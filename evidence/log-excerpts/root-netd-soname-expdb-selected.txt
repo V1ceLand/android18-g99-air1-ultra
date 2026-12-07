@@ -1,0 +1,31 @@
+NetBpfLoad: success.it" V!
+init: starting service 'netd1shot'...u:o[!
+init: ... started service 'netd1shot' has pid 1053th="/d]!
+init: SVC_EXEC service 'netd1shot' pid 1053 (uid 0 gid 0+1 context default) started; waiting...c^!
+NetdUpdatable: libnetd_updatable_init: Initializingudit(`!
+NetdUpdatable: libnetd_updatable_init: Failed: 26Q3+ platform with kernel version < 5.15.0 is unsupported12879 sa!
+init: Service 'netd1shot' (pid 1053) received SIGABRT waiting took 0.099000 seconds" inoh!
+init: Sending SIGKILL to service 'netd1shot' (pid 1053) process group...i!
+init: Service netd1shot has 'reboot_on_failure' option and failed, shutting down system.k!
+init: Got shutdown_command 'reboot,netd1shot-fail' Calling HandlePowerctlMessage()permisn!
+init: Reboot start, reason: reboot,netd1shot-fail, reboot_target: netd1shot-failr!
+NetBpfLoad: success.6274
+init: starting service 'netd1shot'...fil
+init: ... started service 'netd1shot' has pid 1059.056:4
+init: SVC_EXEC service 'netd1shot' pid 1059 (uid 0 gid 0+1 context default) started; waiting...s
+init: Service 'netd1shot' (pid 1059) exited with status 1 waiting took 0.033000 seconds7
+init: Sending SIGKILL to service 'netd1shot' (pid 1059) process group...
+init: Service netd1shot has 'reboot_on_failure' option and failed, shutting down system.
+init: Got shutdown_command 'reboot,netd1shot-fail' Calling HandlePowerctlMessage()unctio
+init: Reboot start, reason: reboot,netd1shot-fail, reboot_target: netd1shot-fail
+NetBpfLoad: success.t_r:
+init: starting service 'netd1shot'...ino
+init: ... started service 'netd1shot' has pid 1050 denie
+init: SVC_EXEC service 'netd1shot' pid 1050 (uid 0 gid 0+1 context default) started; waiting...t
+NetdUpdatable: libnetd_updatable_init: Initializings=fil
+NetdUpdatable: libnetd_updatable_init: Failed: Failed to get program from /sys/fs/bpf/netd_shared/prog_netd_sockops_prog: No such file or directory871 s
+init: Service 'netd1shot' (pid 1050) received SIGABRT waiting took 0.090000 secondstext=
+init: Sending SIGKILL to service 'netd1shot' (pid 1050) process group...
+init: Service netd1shot has 'reboot_on_failure' option and failed, shutting down system.
+init: Got shutdown_command 'reboot,netd1shot-fail' Calling HandlePowerctlMessage()th="/d
+init: Reboot start, reason: reboot,netd1shot-fail, reboot_target: netd1shot-fail

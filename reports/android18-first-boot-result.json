@@ -1,0 +1,34 @@
+{
+  "image": "system-air1-netd-sockopsgate-debug.img",
+  "bytes": 2105049088,
+  "sha256": "79d8bd96ac6ecfe233dd88fadf838e1a286b47d2f944c433e9834284206708db",
+  "e2fsck": 0,
+  "avb_verification": "PASS",
+  "status": "REAL DEVICE BOOT COMPLETED; SETTINGS OPENED",
+  "before_sha256": "7d5e1b4c9d70b1d2855f6360475d3b501dcfaffd3a57207f9b3c83b19ac734ac",
+  "patches": [
+    {
+      "va": "0xc128",
+      "behavior": "Attach/query sockops only if actual kernel major.minor >=5.15"
+    },
+    {
+      "va": "0xc414",
+      "behavior": "Attach/query sockops only if actual kernel major.minor >=5.15"
+    }
+  ],
+  "note": "Android 18 has isAtLeast26Q4=true. The unsupported sockops attachment and matching query are gated on real kernel>=5.15. All other BPF attachments, queries and loopback tests remain.",
+  "gzip_bytes": 1210028977,
+  "gzip_sha256": "179c295b14fd4dacbf77bd8ca06942f34abcd77cff76ecbd6cc943159fb188a1",
+  "device": "IIIF150 Air1 Ultra",
+  "build": "DP21.261120.006/17058340",
+  "preview_sdk": "3801",
+  "kernel": "5.10.269-android12-9-gca85c2b73fa0-ab16967604",
+  "validation": "sys.boot_completed=1; surfaceflinger/netd/zygote running; Settings About phone rendered",
+  "limits": [
+    "Experimental DSU single boot; no permanent system flash.",
+    "Wi-Fi connectivity, cellular, cameras and battery life not fully tested.",
+    "Sockops feature requiring kernel 5.15+ is not enabled on this 5.10 kernel.",
+    "Kernelstats BTF/CO-RE programs are unavailable on this kernel.",
+    "Official development build still reports release=17, SDK=37 and preview_sdk=3801; version properties were not spoofed."
+  ]
+}

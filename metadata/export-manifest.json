@@ -1,0 +1,1258 @@
+[
+  {
+    "source": "port-air1/apply_dsu_soname_delta.py",
+    "path": "historical/scripts/apply_dsu_soname_delta.py",
+    "bytes": 4438,
+    "source_sha256": "339684a8a3e7cf8a440ceb01f230f879e2e38e33241112b067f7724882d7245f",
+    "published_sha256": "339684a8a3e7cf8a440ceb01f230f879e2e38e33241112b067f7724882d7245f",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/archive_booted_candidate.py",
+    "path": "historical/scripts/archive_booted_candidate.py",
+    "bytes": 1823,
+    "source_sha256": "a88551f04065e666e27f896c27b49c1bd92d47ee888a5249ba547d4e7187a449",
+    "published_sha256": "a88551f04065e666e27f896c27b49c1bd92d47ee888a5249ba547d4e7187a449",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/audit_kmi.py",
+    "path": "historical/scripts/audit_kmi.py",
+    "bytes": 1375,
+    "source_sha256": "316f09212b1be76d5eea0e9313f9e2bc6c4a10d3ee1cea1906b79bbb89c81d6f",
+    "published_sha256": "316f09212b1be76d5eea0e9313f9e2bc6c4a10d3ee1cea1906b79bbb89c81d6f",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/audit_kmi_full.py",
+    "path": "historical/scripts/audit_kmi_full.py",
+    "bytes": 3711,
+    "source_sha256": "790b9c261e3625fc6a21cb0e02f829b1dd8b03a24f1cbe3c5437ceb664283a6a",
+    "published_sha256": "790b9c261e3625fc6a21cb0e02f829b1dd8b03a24f1cbe3c5437ceb664283a6a",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/audit_module_sources.py",
+    "path": "historical/scripts/audit_module_sources.py",
+    "bytes": 2105,
+    "source_sha256": "e1b46198c13026f87481603a50d47222228d9092d99cf0a014638d9ab7110f33",
+    "published_sha256": "e1b46198c13026f87481603a50d47222228d9092d99cf0a014638d9ab7110f33",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/backup_current_evox.py",
+    "path": "historical/scripts/backup_current_evox.py",
+    "bytes": 3243,
+    "source_sha256": "fa7f1655a6ecbae3b47882bb887dbb243f492c0bd380791fd49a97bccc0ae8c2",
+    "published_sha256": "fa7f1655a6ecbae3b47882bb887dbb243f492c0bd380791fd49a97bccc0ae8c2",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/capture_root_expdb.py",
+    "path": "historical/scripts/capture_root_expdb.py",
+    "bytes": 1162,
+    "source_sha256": "176b2dca17a262664284ed36a48165d7f52b0f717035d1d5037d26e1ea560d79",
+    "published_sha256": "176b2dca17a262664284ed36a48165d7f52b0f717035d1d5037d26e1ea560d79",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/finish_dsu_candidate.py",
+    "path": "historical/scripts/finish_dsu_candidate.py",
+    "bytes": 2968,
+    "source_sha256": "c0ef71f7a1df39c21cf670db2b26fbbc65f6133597c835c8b3d9d06921c0f104",
+    "published_sha256": "c0ef71f7a1df39c21cf670db2b26fbbc65f6133597c835c8b3d9d06921c0f104",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/inspect_bpf.py",
+    "path": "historical/scripts/inspect_bpf.py",
+    "bytes": 1084,
+    "source_sha256": "1ec4402a18d5bd5db192112884a2fac0d8a0102029eadf67f65bafbca7898524",
+    "published_sha256": "1ec4402a18d5bd5db192112884a2fac0d8a0102029eadf67f65bafbca7898524",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/inspect_dsu_extents.py",
+    "path": "historical/scripts/inspect_dsu_extents.py",
+    "bytes": 1977,
+    "source_sha256": "ba1266acef003447b178918f43ecdaeeca88cab67f20358ef0d8e5e1fada24cf",
+    "published_sha256": "ba1266acef003447b178918f43ecdaeeca88cab67f20358ef0d8e5e1fada24cf",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/inspect_vendor.py",
+    "path": "historical/scripts/inspect_vendor.py",
+    "bytes": 2678,
+    "source_sha256": "bd280fe06ffa82c4ef481898ad5d12fead03bc3f9ef88b1d0ec457476cee4a25",
+    "published_sha256": "bd280fe06ffa82c4ef481898ad5d12fead03bc3f9ef88b1d0ec457476cee4a25",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/library_delta_builder.py",
+    "path": "historical/scripts/library_delta_builder.py",
+    "bytes": 3250,
+    "source_sha256": "3d8979423e7ccd8ff90c13d88a4ce990997806bc988fb761cfdb434f82d05f62",
+    "published_sha256": "3d8979423e7ccd8ff90c13d88a4ce990997806bc988fb761cfdb434f82d05f62",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/map_dsu_readonly.py",
+    "path": "historical/scripts/map_dsu_readonly.py",
+    "bytes": 2171,
+    "source_sha256": "32a71babaedda0514602a8f47ad7ed581265e4863bd39b71c480a779261cdf61",
+    "published_sha256": "32a71babaedda0514602a8f47ad7ed581265e4863bd39b71c480a779261cdf61",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/monitor_boot.py",
+    "path": "historical/scripts/monitor_boot.py",
+    "bytes": 3285,
+    "source_sha256": "3e943f85a8415d00d93f081c5d6ab66be735755df2e2610bb52aebe164671de9",
+    "published_sha256": "78c52c305b93acd41cbe1423544ca7b90eb93727b9e4acbf5cc1a627648f80ba",
+    "redacted": true
+  },
+  {
+    "source": "port-air1/prepare_dsu_apexanchor.py",
+    "path": "historical/scripts/prepare_dsu_apexanchor.py",
+    "bytes": 4482,
+    "source_sha256": "d2bef43042767333186ebac9f9eaa003792f9b54b45a5a1149a193946666a1e1",
+    "published_sha256": "d2bef43042767333186ebac9f9eaa003792f9b54b45a5a1149a193946666a1e1",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_compat.py",
+    "path": "historical/scripts/prepare_dsu_compat.py",
+    "bytes": 4709,
+    "source_sha256": "dbe0da76917db7e7786d3b60015b799bf8b34d77ec8df6975fdb2032e7e8164f",
+    "published_sha256": "dbe0da76917db7e7786d3b60015b799bf8b34d77ec8df6975fdb2032e7e8164f",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_directloader.py",
+    "path": "historical/scripts/prepare_dsu_directloader.py",
+    "bytes": 4723,
+    "source_sha256": "dc647ff1fcb33fea5218d66f3f75eb45bedfc36055e2ce9b80a4add82c764836",
+    "published_sha256": "dc647ff1fcb33fea5218d66f3f75eb45bedfc36055e2ce9b80a4add82c764836",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_earlyadb.py",
+    "path": "historical/scripts/prepare_dsu_earlyadb.py",
+    "bytes": 3859,
+    "source_sha256": "7c4ab0e8094f15f080bad716eae028722f7aec969c967faf69d92ac1d4bcc995",
+    "published_sha256": "7c4ab0e8094f15f080bad716eae028722f7aec969c967faf69d92ac1d4bcc995",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_loader.py",
+    "path": "historical/scripts/prepare_dsu_loader.py",
+    "bytes": 5807,
+    "source_sha256": "a031a626fc9ec09ab18c40a9401bbc9611f3bd91b1979a06d8e0cbaa51a238b4",
+    "published_sha256": "a031a626fc9ec09ab18c40a9401bbc9611f3bd91b1979a06d8e0cbaa51a238b4",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_netd510.py",
+    "path": "historical/scripts/prepare_dsu_netd510.py",
+    "bytes": 3753,
+    "source_sha256": "b49dfe980f40460697a942a4858360c077e19c2eaa58930ac32da4729f0d50e3",
+    "published_sha256": "b49dfe980f40460697a942a4858360c077e19c2eaa58930ac32da4729f0d50e3",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_netd_soname.py",
+    "path": "historical/scripts/prepare_dsu_netd_soname.py",
+    "bytes": 3902,
+    "source_sha256": "c787588ed42c1dd3baa39f7251a78f635cf98d1ba1690355a0ec6ea316e7f7fd",
+    "published_sha256": "c787588ed42c1dd3baa39f7251a78f635cf98d1ba1690355a0ec6ea316e7f7fd",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_dsu_sockopsgate.py",
+    "path": "historical/scripts/prepare_dsu_sockopsgate.py",
+    "bytes": 2235,
+    "source_sha256": "277cc5508943369af9a550c6a2b9abdf3af844e53b56096f7e62525f3a66b9fe",
+    "published_sha256": "277cc5508943369af9a550c6a2b9abdf3af844e53b56096f7e62525f3a66b9fe",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/prepare_evox12.py",
+    "path": "historical/scripts/prepare_evox12.py",
+    "bytes": 1347,
+    "source_sha256": "28a49edb3309928e68d46766ceef5c3ed34378bc2ea445fb4e1f24b0acfe0e9d",
+    "published_sha256": "28a49edb3309928e68d46766ceef5c3ed34378bc2ea445fb4e1f24b0acfe0e9d",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/provision_dsu_adbkey.py",
+    "path": "historical/scripts/provision_dsu_adbkey.py",
+    "bytes": 2536,
+    "source_sha256": "5bc514df4c10152b4834364f302a13d0038c05e2d83f6a7cfa156ca55542e42a",
+    "published_sha256": "1f7124a03d4b910cebe1b3080adaa21ccdbd0ad83b92eaa46d77aaba930ff8c5",
+    "redacted": true
+  },
+  {
+    "source": "port-air1/root_probe.py",
+    "path": "historical/scripts/root_probe.py",
+    "bytes": 527,
+    "source_sha256": "5b05cf3f8c99028e34d38ae0bc125a4bd10b723112de5ecf1b3b4cdd1238fdcb",
+    "published_sha256": "5b05cf3f8c99028e34d38ae0bc125a4bd10b723112de5ecf1b3b4cdd1238fdcb",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/serve_dsu.py",
+    "path": "historical/scripts/serve_dsu.py",
+    "bytes": 1520,
+    "source_sha256": "33dd2adc4806d789d45bd94c63357dedbd155645007576c5fd5257897d281926",
+    "published_sha256": "33dd2adc4806d789d45bd94c63357dedbd155645007576c5fd5257897d281926",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/sign_dsu_diagnostic.py",
+    "path": "historical/scripts/sign_dsu_diagnostic.py",
+    "bytes": 3140,
+    "source_sha256": "a1d6ce308c12d1016b331946b7672e7fb3fd7d4fb5d9956bba596099c8814aa1",
+    "published_sha256": "a1d6ce308c12d1016b331946b7672e7fb3fd7d4fb5d9956bba596099c8814aa1",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/validate_dsu_directloader.py",
+    "path": "historical/scripts/validate_dsu_directloader.py",
+    "bytes": 1607,
+    "source_sha256": "a1376c99e70560035cc001aa59ab718d35f2beac7091456631d3dc44f13490a5",
+    "published_sha256": "a1376c99e70560035cc001aa59ab718d35f2beac7091456631d3dc44f13490a5",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/smoke-driver.sh",
+    "path": "historical/text/smoke-driver.sh",
+    "bytes": 1611,
+    "source_sha256": "6414b862e57251e253fc736f678d6073486600a50b10dbd7dc78da512156029d",
+    "published_sha256": "6414b862e57251e253fc736f678d6073486600a50b10dbd7dc78da512156029d",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/NetBpfLoad-main.cpp",
+    "path": "historical/text/NetBpfLoad-main.cpp",
+    "bytes": 74239,
+    "source_sha256": "58cfdbb928d59ba2c3d429bc6025ea0934e95b4bbab93e807a959888a2dbb154",
+    "published_sha256": "58cfdbb928d59ba2c3d429bc6025ea0934e95b4bbab93e807a959888a2dbb154",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/bpf-api-detection-disasm.txt",
+    "path": "historical/text/bpf-api-detection-disasm.txt",
+    "bytes": 3819,
+    "source_sha256": "1d00f04051a2bee81ae92a75bcb9105cc50ddda3d307867e2194b69cc22333f0",
+    "published_sha256": "1d00f04051a2bee81ae92a75bcb9105cc50ddda3d307867e2194b69cc22333f0",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/bpf-kernel-check.txt",
+    "path": "historical/text/bpf-kernel-check.txt",
+    "bytes": 2474,
+    "source_sha256": "f1916585379e5b625edb3702bbec184e7a27e03acb46e00d9cf32ad96082496f",
+    "published_sha256": "f1916585379e5b625edb3702bbec184e7a27e03acb46e00d9cf32ad96082496f",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netbpfload-main-disasm.txt",
+    "path": "historical/text/netbpfload-main-disasm.txt",
+    "bytes": 17075,
+    "source_sha256": "c8166ad612e4acafdbd69b745adb840e223ca77be1bc57da4c1784ca87a9206c",
+    "published_sha256": "c8166ad612e4acafdbd69b745adb840e223ca77be1bc57da4c1784ca87a9206c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/directloader-netbpfload.rc",
+    "path": "historical/text/directloader-netbpfload.rc",
+    "bytes": 3200,
+    "source_sha256": "3697377986b99c794b34a4e598839e47c07f63b2ef349a747662201760b31ddc",
+    "published_sha256": "3697377986b99c794b34a4e598839e47c07f63b2ef349a747662201760b31ddc",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/earlyadb-netbpfload.rc",
+    "path": "historical/text/earlyadb-netbpfload.rc",
+    "bytes": 3200,
+    "source_sha256": "73ab2c8e0662c69a4ed4a4b2d93ae58060315c1dab6e6ed7adae4017b01605cf",
+    "published_sha256": "73ab2c8e0662c69a4ed4a4b2d93ae58060315c1dab6e6ed7adae4017b01605cf",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netd510-debugfs-commands.txt",
+    "path": "historical/text/netd510-debugfs-commands.txt",
+    "bytes": 362,
+    "source_sha256": "e91198d600e833b1880654e430d35531e6731017701039967d14dc008581446b",
+    "published_sha256": "e91198d600e833b1880654e430d35531e6731017701039967d14dc008581446b",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/stock.dts",
+    "path": "historical/text/stock.dts",
+    "bytes": 231983,
+    "source_sha256": "04d1f136d222ba8c201036afb68db76d977e6d72be0431c1853f4e14e1edc7cb",
+    "published_sha256": "04d1f136d222ba8c201036afb68db76d977e6d72be0431c1853f4e14e1edc7cb",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/stock-merged.dts",
+    "path": "historical/text/stock-merged.dts",
+    "bytes": 268702,
+    "source_sha256": "10f7f9730a73b54e63b46997e0c5674141d729821d4f605680faa38495397dc1",
+    "published_sha256": "10f7f9730a73b54e63b46997e0c5674141d729821d4f605680faa38495397dc1",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/live-modules.txt",
+    "path": "historical/text/live-modules.txt",
+    "bytes": 24166,
+    "source_sha256": "68c9c5d72733359b23367e998bc6becaac1471551b437c5259ef4e65883fd315",
+    "published_sha256": "68c9c5d72733359b23367e998bc6becaac1471551b437c5259ef4e65883fd315",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/vendor-dlkm-inventory.txt",
+    "path": "historical/text/vendor-dlkm-inventory.txt",
+    "bytes": 3318,
+    "source_sha256": "76ee252351946d82d0fca964dac8c5f038609f9c1af9ec0e991b0aa12cdaa2af",
+    "published_sha256": "76ee252351946d82d0fca964dac8c5f038609f9c1af9ec0e991b0aa12cdaa2af",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dtc-stock-warnings.txt",
+    "path": "historical/text/dtc-stock-warnings.txt",
+    "bytes": 12594,
+    "source_sha256": "2130dd7ff93a10d302f8f3710c1bd63e7b2c3b61adcf0363b3978ac0cd39055f",
+    "published_sha256": "2130dd7ff93a10d302f8f3710c1bd63e7b2c3b61adcf0363b3978ac0cd39055f",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dtc-merged-warnings.txt",
+    "path": "historical/text/dtc-merged-warnings.txt",
+    "bytes": 24458,
+    "source_sha256": "a28fc0e9ff0870ef6543d59dd402299ffb9bb601fd5d3a2cd16c7c7fc1e66892",
+    "published_sha256": "a28fc0e9ff0870ef6543d59dd402299ffb9bb601fd5d3a2cd16c7c7fc1e66892",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dtc-roundtrip-warnings.txt",
+    "path": "historical/text/dtc-roundtrip-warnings.txt",
+    "bytes": 125434,
+    "source_sha256": "3849f970cca736633fc182f1b7fdbfa672d50cfd78b8bf88cec8b1da6a4d43ae",
+    "published_sha256": "3849f970cca736633fc182f1b7fdbfa672d50cfd78b8bf88cec8b1da6a4d43ae",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/android18-first-boot-result.json",
+    "path": "reports/android18-first-boot-result.json",
+    "bytes": 1650,
+    "source_sha256": "d324ab574a8ac77a728a8d59af3116e51fe4d69c36aaa9765ec8927a5fc28558",
+    "published_sha256": "d324ab574a8ac77a728a8d59af3116e51fe4d69c36aaa9765ec8927a5fc28558",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/boot-candidate-check.json",
+    "path": "reports/boot-candidate-check.json",
+    "bytes": 397,
+    "source_sha256": "ddff09ff226f9fe7fe5752b699767825d7c03a8939db0d70bc18ffeac651453c",
+    "published_sha256": "ddff09ff226f9fe7fe5752b699767825d7c03a8939db0d70bc18ffeac651453c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-apexanchor-candidate.json",
+    "path": "reports/dsu-apexanchor-candidate.json",
+    "bytes": 619,
+    "source_sha256": "4e2facf1c12495461670a69ac8417c94396346be9ce0d08408fa89770b315244",
+    "published_sha256": "4e2facf1c12495461670a69ac8417c94396346be9ce0d08408fa89770b315244",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-compat-candidate.json",
+    "path": "reports/dsu-compat-candidate.json",
+    "bytes": 1213,
+    "source_sha256": "a3b42f7a538159f6f4a026630bda13269ce997ecf786033b358050c26abfe4eb",
+    "published_sha256": "a3b42f7a538159f6f4a026630bda13269ce997ecf786033b358050c26abfe4eb",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-compat-validation.json",
+    "path": "reports/dsu-compat-validation.json",
+    "bytes": 354,
+    "source_sha256": "273f53b739d574804a3c299f42494ee60752b3e64bb9f764c22802da835ceb3c",
+    "published_sha256": "273f53b739d574804a3c299f42494ee60752b3e64bb9f764c22802da835ceb3c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-directloader-candidate.json",
+    "path": "reports/dsu-directloader-candidate.json",
+    "bytes": 450,
+    "source_sha256": "c687a07f60302261101ff03c455a78898d02ea8640fc3570c3e5f2cde0812d5f",
+    "published_sha256": "c687a07f60302261101ff03c455a78898d02ea8640fc3570c3e5f2cde0812d5f",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-earlyadb-candidate.json",
+    "path": "reports/dsu-earlyadb-candidate.json",
+    "bytes": 504,
+    "source_sha256": "aaa459d0eb9aa21a59d8c616608e2256c41fa47bfb38dfc6388dad43381969f3",
+    "published_sha256": "aaa459d0eb9aa21a59d8c616608e2256c41fa47bfb38dfc6388dad43381969f3",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-earlyadb-validation.json",
+    "path": "reports/dsu-earlyadb-validation.json",
+    "bytes": 249,
+    "source_sha256": "aaebd3a3d8803f7075295bf1e2d07e603791320a9ed87dac193632e0175d2781",
+    "published_sha256": "aaebd3a3d8803f7075295bf1e2d07e603791320a9ed87dac193632e0175d2781",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-loader-candidate.json",
+    "path": "reports/dsu-loader-candidate.json",
+    "bytes": 897,
+    "source_sha256": "b65343bcfdb0c37a0d79611b3a49194a72658ed9e3d4aee3f49a4fb8cf96c410",
+    "published_sha256": "b65343bcfdb0c37a0d79611b3a49194a72658ed9e3d4aee3f49a4fb8cf96c410",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-loader-validation.json",
+    "path": "reports/dsu-loader-validation.json",
+    "bytes": 249,
+    "source_sha256": "71b1cb0f629d9045c2668479af9fafd1f453b357ef4b823da09134d87ba2a3ce",
+    "published_sha256": "71b1cb0f629d9045c2668479af9fafd1f453b357ef4b823da09134d87ba2a3ce",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-netd-sockopsgate-candidate.json",
+    "path": "reports/dsu-netd-sockopsgate-candidate.json",
+    "bytes": 789,
+    "source_sha256": "3bce5b1a7173b50e0b153b1dce0029e75dc9e690d40fbe25acef2b5cbb5c9d1e",
+    "published_sha256": "3bce5b1a7173b50e0b153b1dce0029e75dc9e690d40fbe25acef2b5cbb5c9d1e",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-netd510-candidate.json",
+    "path": "reports/dsu-netd510-candidate.json",
+    "bytes": 851,
+    "source_sha256": "cb214b3e252bee0c0699f4106d1261b6069f2e2c96bff3e26a702e8dc0a9a584",
+    "published_sha256": "cb214b3e252bee0c0699f4106d1261b6069f2e2c96bff3e26a702e8dc0a9a584",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-netd510-soname-candidate.json",
+    "path": "reports/dsu-netd510-soname-candidate.json",
+    "bytes": 455,
+    "source_sha256": "0729ad1f2a37107940015451efb184305a92e947c5800b4867047db17c10829d",
+    "published_sha256": "0729ad1f2a37107940015451efb184305a92e947c5800b4867047db17c10829d",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-signed-candidate.json",
+    "path": "reports/dsu-signed-candidate.json",
+    "bytes": 512,
+    "source_sha256": "c04dac89260644dbe5f0fd709f463224883560dd54cc968d767f7bd80a016b73",
+    "published_sha256": "c04dac89260644dbe5f0fd709f463224883560dd54cc968d767f7bd80a016b73",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/dsu-signed-validation.json",
+    "path": "reports/dsu-signed-validation.json",
+    "bytes": 249,
+    "source_sha256": "2b3b88d1a9af781bd698a39c3372c97a0d33605e36b2fdc66903aa7eec7dabc6",
+    "published_sha256": "2b3b88d1a9af781bd698a39c3372c97a0d33605e36b2fdc66903aa7eec7dabc6",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-ci-target-mapping.json",
+    "path": "reports/gki-ci-target-mapping.json",
+    "bytes": 4336,
+    "source_sha256": "37320b235c07b8d69e86066ac2ac0eec2a6ac8522237cacabe8ce52883a5cf7e",
+    "published_sha256": "37320b235c07b8d69e86066ac2ac0eec2a6ac8522237cacabe8ce52883a5cf7e",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/kernel-kmi-audit.json",
+    "path": "reports/kernel-kmi-audit.json",
+    "bytes": 218498,
+    "source_sha256": "79cef88ea7ec71b191931e15c45369f7a8b32f8b79c0c397465bf281a4ab67eb",
+    "published_sha256": "79cef88ea7ec71b191931e15c45369f7a8b32f8b79c0c397465bf281a4ab67eb",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/kernel-kmi-full-audit.json",
+    "path": "reports/kernel-kmi-full-audit.json",
+    "bytes": 3610358,
+    "source_sha256": "b62797691375a62b450fdb3849992960cf13d28bb689e3f3b7f37c351cc12bca",
+    "published_sha256": "b62797691375a62b450fdb3849992960cf13d28bb689e3f3b7f37c351cc12bca",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/mindone-gki-base.json",
+    "path": "reports/mindone-gki-base.json",
+    "bytes": 359,
+    "source_sha256": "2795e29467ad8478f3ce3c9ca67e70071209c8d4eef4400478ec0e6f393d914c",
+    "published_sha256": "2795e29467ad8478f3ce3c9ca67e70071209c8d4eef4400478ec0e6f393d914c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/module-comparison.json",
+    "path": "reports/module-comparison.json",
+    "bytes": 3229,
+    "source_sha256": "03fa226ac6f159998484c1f145be7c52865d00c729a8bdff145501f529e511aa",
+    "published_sha256": "03fa226ac6f159998484c1f145be7c52865d00c729a8bdff145501f529e511aa",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/module-source-audit.json",
+    "path": "reports/module-source-audit.json",
+    "bytes": 79526,
+    "source_sha256": "b7aec1dd1d86e76c791aee1cdff0470fef4d91516127625b7b9eb1d8145e2168",
+    "published_sha256": "b7aec1dd1d86e76c791aee1cdff0470fef4d91516127625b7b9eb1d8145e2168",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/ramdisk-inventory.json",
+    "path": "reports/ramdisk-inventory.json",
+    "bytes": 61738,
+    "source_sha256": "b5939ddf7a823db69addbfa1052604b46a60f79f61eb4a34de90e7e8c910bd9a",
+    "published_sha256": "6305fa805ef88326727a0527425a6588547fa9d46a67ba405cb714ef951d6e23",
+    "redacted": true
+  },
+  {
+    "source": "port-air1/root-diagnostic-candidate.json",
+    "path": "reports/root-diagnostic-candidate.json",
+    "bytes": 528,
+    "source_sha256": "fcee9723bd20283cc28e208e17f609de3a54abcf3af410d6e591e80b86db7f67",
+    "published_sha256": "fcee9723bd20283cc28e208e17f609de3a54abcf3af410d6e591e80b86db7f67",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/stock-dtb-inventory.json",
+    "path": "reports/stock-dtb-inventory.json",
+    "bytes": 368140,
+    "source_sha256": "7c38fcc1f8334075c051d19d26b887be7fc0efa40555aa35df54d7bf6ef772aa",
+    "published_sha256": "7c38fcc1f8334075c051d19d26b887be7fc0efa40555aa35df54d7bf6ef772aa",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/volla-source-tree.json",
+    "path": "reports/volla-source-tree.json",
+    "bytes": 19147835,
+    "source_sha256": "f0e03f05fe8b8da0c5db1626bd03e01f7d73fe41394c120391045dbbfe422cdf",
+    "published_sha256": "f0e03f05fe8b8da0c5db1626bd03e01f7d73fe41394c120391045dbbfe422cdf",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netbpfload-air1",
+    "path": "artifacts/native/netbpfload-air1",
+    "bytes": 102208,
+    "source_sha256": "0270bab03f796f481c4d698e997a79743ff9434a0fc4c8bc38963cd04c62b14b",
+    "published_sha256": "0270bab03f796f481c4d698e997a79743ff9434a0fc4c8bc38963cd04c62b14b",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netbpfload-air1-apexanchor",
+    "path": "artifacts/native/netbpfload-air1-apexanchor",
+    "bytes": 102208,
+    "source_sha256": "7a4b1f96d28e67b36d92746afd74b21855ba489c10595cec3257299dacb69c1d",
+    "published_sha256": "7a4b1f96d28e67b36d92746afd74b21855ba489c10595cec3257299dacb69c1d",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netd-original",
+    "path": "artifacts/native/netd-original",
+    "bytes": 563336,
+    "source_sha256": "0942087e1e5eea84ee72eee139ba681fe608fbfc2d3fb29a204957e2261097e6",
+    "published_sha256": "0942087e1e5eea84ee72eee139ba681fe608fbfc2d3fb29a204957e2261097e6",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netd-air1",
+    "path": "artifacts/native/netd-air1",
+    "bytes": 563336,
+    "source_sha256": "5e435f86c889120a6d17a322032b49203976986ae16de45110a9d3b10c7ffd2a",
+    "published_sha256": "5e435f86c889120a6d17a322032b49203976986ae16de45110a9d3b10c7ffd2a",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/netd-original.o",
+    "path": "artifacts/native/netd-original.o",
+    "bytes": 353992,
+    "source_sha256": "90e5f8ddc7ec06e348f42e727d5aa2b8c59daf35a5a1a5766560d57f66453848",
+    "published_sha256": "90e5f8ddc7ec06e348f42e727d5aa2b8c59daf35a5a1a5766560d57f66453848",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/libnetd_updatable-original.so",
+    "path": "artifacts/native/libnetd_updatable-original.so",
+    "bytes": 102976,
+    "source_sha256": "e9c32b2622e80054cd4cbc8ac8a2ef0b4111c2f3e642a87c5076de7e79e65042",
+    "published_sha256": "e9c32b2622e80054cd4cbc8ac8a2ef0b4111c2f3e642a87c5076de7e79e65042",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/libnetd_updatable-mini.elf",
+    "path": "artifacts/native/libnetd_updatable-mini.elf",
+    "bytes": 17560,
+    "source_sha256": "00f0b232412386ee3f16542d45dad1f0f65088794b2ecade818851dffd56c8b6",
+    "published_sha256": "00f0b232412386ee3f16542d45dad1f0f65088794b2ecade818851dffd56c8b6",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/libnetd_air1.so",
+    "path": "artifacts/native/libnetd_air1.so",
+    "bytes": 102976,
+    "source_sha256": "18d345280fb42e9036e110ff32ff12149823a86f684efa2642692d1bf84792d2",
+    "published_sha256": "18d345280fb42e9036e110ff32ff12149823a86f684efa2642692d1bf84792d2",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/libnetd_air1-soname.so",
+    "path": "artifacts/native/libnetd_air1-soname.so",
+    "bytes": 102976,
+    "source_sha256": "9cfc348659eae74083a3723e2728e8b07003c82db3ab16e779565010dd0ac500",
+    "published_sha256": "9cfc348659eae74083a3723e2728e8b07003c82db3ab16e779565010dd0ac500",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/libnetd_air1-sockopsgate.so",
+    "path": "artifacts/native/libnetd_air1-sockopsgate.so",
+    "bytes": 102976,
+    "source_sha256": "a1c292de50418c73b2147731b209dd14ce586b6dd3793db216b9aaf29a3c8c32",
+    "published_sha256": "a1c292de50418c73b2147731b209dd14ce586b6dd3793db216b9aaf29a3c8c32",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/smoke-results/mtk_pmic_keys-undefined.txt",
+    "path": "artifacts/smoke/mtk_pmic_keys-undefined.txt",
+    "bytes": 936,
+    "source_sha256": "654d9827afd0ea1846fe94d61c80aa48a9fdbb5ce4dc60385631fd7ecc1e5343",
+    "published_sha256": "654d9827afd0ea1846fe94d61c80aa48a9fdbb5ce4dc60385631fd7ecc1e5343",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/smoke-results/mtk_pmic_keys.o",
+    "path": "artifacts/smoke/mtk_pmic_keys.o",
+    "bytes": 11608,
+    "source_sha256": "cdd66365f101c4bbfa6b802cdcc3132a2016d9d944a7063d45a36474c77aecaf",
+    "published_sha256": "cdd66365f101c4bbfa6b802cdcc3132a2016d9d944a7063d45a36474c77aecaf",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/boot-air1-5.10.269-stock-ramdisk.img",
+    "path": "artifacts/boot/boot-air1-5.10.269-stock-ramdisk.img",
+    "bytes": 21082112,
+    "source_sha256": "05d85cfaa2244777748861b5bed0479119a8b3346c3284419caddda8c5676eed",
+    "published_sha256": "05d85cfaa2244777748861b5bed0479119a8b3346c3284419caddda8c5676eed",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/boot-air1-5.10.269-magisk31.1.img",
+    "path": "artifacts/boot/boot-air1-5.10.269-magisk31.1.img",
+    "bytes": 21082112,
+    "source_sha256": "9512d60854e864c0a83823fa11a0e7e6b692a3292eac6d163d2741a33b463811",
+    "published_sha256": "9512d60854e864c0a83823fa11a0e7e6b692a3292eac6d163d2741a33b463811",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-5.10.269/vmlinux.symvers",
+    "path": "provenance/5.10.269/vmlinux.symvers",
+    "bytes": 444237,
+    "source_sha256": "b6cdc059920ac4ca4f8a27e281afac66d24669c5b6f35b57e35ca183a1fc8e14",
+    "published_sha256": "b6cdc059920ac4ca4f8a27e281afac66d24669c5b6f35b57e35ca183a1fc8e14",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-prebuilt/vmlinux.symvers",
+    "path": "provenance/6.18.32/vmlinux.symvers",
+    "bytes": 589024,
+    "source_sha256": "c27b98a92aac359b1d68ece359c97b1ea3375981a71f269dfdf2607890724621",
+    "published_sha256": "c27b98a92aac359b1d68ece359c97b1ea3375981a71f269dfdf2607890724621",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-prebuilt/abi_symbollist",
+    "path": "provenance/6.18.32/abi_symbollist",
+    "bytes": 903283,
+    "source_sha256": "fd6eaf70e2d1ad2a9153eaa1503704404f2ffe4944ddc67e77ef24f62f6736bf",
+    "published_sha256": "fd6eaf70e2d1ad2a9153eaa1503704404f2ffe4944ddc67e77ef24f62f6736bf",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-prebuilt/manifest.xml",
+    "path": "provenance/6.18.32/manifest.xml",
+    "bytes": 9638,
+    "source_sha256": "9ded9107b1214bbc4b401ac0a7388e8483e81e12b2a9fdbd966d4a10db0b3818",
+    "published_sha256": "9ded9107b1214bbc4b401ac0a7388e8483e81e12b2a9fdbd966d4a10db0b3818",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-prebuilt/gki-info.txt",
+    "path": "provenance/6.18.32/gki-info.txt",
+    "bytes": 193,
+    "source_sha256": "4245fb669025a5791f5c11beb0066c8cd39dea0b3671622d66912e33d6270172",
+    "published_sha256": "4245fb669025a5791f5c11beb0066c8cd39dea0b3671622d66912e33d6270172",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-sockopsgate-about.png",
+    "path": "evidence/screenshots/dsu-sockopsgate-about.png",
+    "bytes": 115793,
+    "source_sha256": "986e85d51f0c714349daf5ef4405699755549f62e01a803c300350a568cc8b33",
+    "published_sha256": "986e85d51f0c714349daf5ef4405699755549f62e01a803c300350a568cc8b33",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-sockopsgate-booted.png",
+    "path": "evidence/screenshots/dsu-sockopsgate-booted.png",
+    "bytes": 1331759,
+    "source_sha256": "1bf14fe78e300bf309e54e328feb5a7ebb26eb348973bb366050a203223be9ca",
+    "published_sha256": "1bf14fe78e300bf309e54e328feb5a7ebb26eb348973bb366050a203223be9ca",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-sockopsgate-startup.png",
+    "path": "evidence/screenshots/dsu-sockopsgate-startup.png",
+    "bytes": 43406,
+    "source_sha256": "3ce5faf517815c92377236b50fb3149748cafb5944c0e76ef1693538cfcae4f5",
+    "published_sha256": "3ce5faf517815c92377236b50fb3149748cafb5944c0e76ef1693538cfcae4f5",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-apexanchor-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-apexanchor-boot-sequence.json",
+    "bytes": 3447,
+    "source_sha256": "33aacc42f58b055d68d40b7c7da86216b23e047d254bd522159deccde776a98a",
+    "published_sha256": "33aacc42f58b055d68d40b7c7da86216b23e047d254bd522159deccde776a98a",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-compat-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-compat-boot-sequence.json",
+    "bytes": 2727,
+    "source_sha256": "c66cf2179a4c65112dcf67c08e7a6a9c92b368afc6fea1334c51724152e3c81a",
+    "published_sha256": "c66cf2179a4c65112dcf67c08e7a6a9c92b368afc6fea1334c51724152e3c81a",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-directloader-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-directloader-boot-sequence.json",
+    "bytes": 3391,
+    "source_sha256": "918da140e150af2bf0c989a692ad1a516fa039612880fa4cb4cc2d4aff988746",
+    "published_sha256": "918da140e150af2bf0c989a692ad1a516fa039612880fa4cb4cc2d4aff988746",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-earlyadb-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-earlyadb-boot-sequence.json",
+    "bytes": 2869,
+    "source_sha256": "ecebed716c2ae06404a3d71dd2da91618fa606d5e28841becc6a4327f7a10c95",
+    "published_sha256": "ecebed716c2ae06404a3d71dd2da91618fa606d5e28841becc6a4327f7a10c95",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-loader510-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-loader510-boot-sequence.json",
+    "bytes": 3361,
+    "source_sha256": "6099ad721a0c5a2af65fd4228d45cb8102ea1335e844cacfd1bb3f1bb800cca2",
+    "published_sha256": "6099ad721a0c5a2af65fd4228d45cb8102ea1335e844cacfd1bb3f1bb800cca2",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-netd-soname-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-netd-soname-boot-sequence.json",
+    "bytes": 3433,
+    "source_sha256": "e78cd0e11bc1d184c2948a4e88de3cbad3ba838d4238eed631bfff7085f062ec",
+    "published_sha256": "e78cd0e11bc1d184c2948a4e88de3cbad3ba838d4238eed631bfff7085f062ec",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-netd510-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-netd510-boot-sequence.json",
+    "bytes": 3433,
+    "source_sha256": "e78cd0e11bc1d184c2948a4e88de3cbad3ba838d4238eed631bfff7085f062ec",
+    "published_sha256": "e78cd0e11bc1d184c2948a4e88de3cbad3ba838d4238eed631bfff7085f062ec",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-signed-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-signed-boot-sequence.json",
+    "bytes": 3362,
+    "source_sha256": "3408e719dff66beea7575c392504bafe63f0e7c8e953b86f6d36bf4edb42a237",
+    "published_sha256": "3408e719dff66beea7575c392504bafe63f0e7c8e953b86f6d36bf4edb42a237",
+    "redacted": false
+  },
+  {
+    "source": "diagnostics/dsu-sockopsgate-boot-sequence.json",
+    "path": "evidence/boot-sequences/dsu-sockopsgate-boot-sequence.json",
+    "bytes": 2709,
+    "source_sha256": "35fbb95a62ed7368317d51f600cf60cd668a7860e95ccc09bc7dd37f2e36099c",
+    "published_sha256": "35fbb95a62ed7368317d51f600cf60cd668a7860e95ccc09bc7dd37f2e36099c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/00-new.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/00-new.bin",
+    "bytes": 4096,
+    "source_sha256": "c3784fe639dbd8f266747e9541a5fe97b44c61d5e4183bc32d65897178407ad9",
+    "published_sha256": "c3784fe639dbd8f266747e9541a5fe97b44c61d5e4183bc32d65897178407ad9",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/00-old.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/00-old.bin",
+    "bytes": 4096,
+    "source_sha256": "98f7d7b6265c172783b77131673cca73925c736c820160f7ac7cc83ffee2243c",
+    "published_sha256": "98f7d7b6265c172783b77131673cca73925c736c820160f7ac7cc83ffee2243c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/01-new.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/01-new.bin",
+    "bytes": 4096,
+    "source_sha256": "ef58caa5493f60de8634bde8a1d6d7988ed15083ac4ab3ba6f66bb1736e67d14",
+    "published_sha256": "ef58caa5493f60de8634bde8a1d6d7988ed15083ac4ab3ba6f66bb1736e67d14",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/01-old.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/01-old.bin",
+    "bytes": 4096,
+    "source_sha256": "b81e6e301e208c5f1a5817b77b48645a7a785046a16886db6824c8d4c0ba0e3b",
+    "published_sha256": "b81e6e301e208c5f1a5817b77b48645a7a785046a16886db6824c8d4c0ba0e3b",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/02-new.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/02-new.bin",
+    "bytes": 4096,
+    "source_sha256": "2010606fb2aaafb709d02421f1cf70ac58569cec6fbce41c65debfd290e8ffc5",
+    "published_sha256": "2010606fb2aaafb709d02421f1cf70ac58569cec6fbce41c65debfd290e8ffc5",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/02-old.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/02-old.bin",
+    "bytes": 4096,
+    "source_sha256": "4948a9d0eea63f1b65b677d4279cbccf23f2f8efd7d9a3cd7f991e8755953fa0",
+    "published_sha256": "4948a9d0eea63f1b65b677d4279cbccf23f2f8efd7d9a3cd7f991e8755953fa0",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/03-new.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/03-new.bin",
+    "bytes": 4096,
+    "source_sha256": "6dc1d8e55fe8789bd36579cd92ba0e0159b608f5c54029d39a3997c3dd168a6e",
+    "published_sha256": "6dc1d8e55fe8789bd36579cd92ba0e0159b608f5c54029d39a3997c3dd168a6e",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/03-old.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/03-old.bin",
+    "bytes": 4096,
+    "source_sha256": "0997bf4dd0d992bc219e609ba9ef12e84f0ca64b855c92ec989004f3916045e3",
+    "published_sha256": "0997bf4dd0d992bc219e609ba9ef12e84f0ca64b855c92ec989004f3916045e3",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/04-new.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/04-new.bin",
+    "bytes": 4096,
+    "source_sha256": "c57d5a107c6a7fe3eb6daa130c2f5ea6c907e1f3650a9b3c7148090347565c3c",
+    "published_sha256": "c57d5a107c6a7fe3eb6daa130c2f5ea6c907e1f3650a9b3c7148090347565c3c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/04-old.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/04-old.bin",
+    "bytes": 4096,
+    "source_sha256": "fbee653f2bd49d23302443e6d448eeefb31478c0fc6abbc7642a57dec27fc121",
+    "published_sha256": "fbee653f2bd49d23302443e6d448eeefb31478c0fc6abbc7642a57dec27fc121",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/05-new.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/05-new.bin",
+    "bytes": 4096,
+    "source_sha256": "a40e08bd2fd581bc1f1d658a2944a1d96e3d183080e31864f25b7cd8bcba0bc8",
+    "published_sha256": "a40e08bd2fd581bc1f1d658a2944a1d96e3d183080e31864f25b7cd8bcba0bc8",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/05-old.bin",
+    "path": "artifacts/deltas/delta-netd510-soname/05-old.bin",
+    "bytes": 4096,
+    "source_sha256": "d7db495f4c1c548e9e31c844348a08904a924d94d36c918f4bcaf85380b3c580",
+    "published_sha256": "d7db495f4c1c548e9e31c844348a08904a924d94d36c918f4bcaf85380b3c580",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd510-soname/manifest.json",
+    "path": "artifacts/deltas/delta-netd510-soname/manifest.json",
+    "bytes": 2061,
+    "source_sha256": "0ea53b3d4a87cf29eda36fdc74e9bee57510479ca6187e9c6a59b67146d454de",
+    "published_sha256": "0ea53b3d4a87cf29eda36fdc74e9bee57510479ca6187e9c6a59b67146d454de",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/00-new.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/00-new.bin",
+    "bytes": 4096,
+    "source_sha256": "73054098ead70156bd3b08244cc6fbd81e2142c98ae06256839bc17877685ea8",
+    "published_sha256": "73054098ead70156bd3b08244cc6fbd81e2142c98ae06256839bc17877685ea8",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/00-old.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/00-old.bin",
+    "bytes": 4096,
+    "source_sha256": "7b55dc3fafb9d29b15556df053d99b4391dab2e40e9d3ddf05eafd43874ac17a",
+    "published_sha256": "7b55dc3fafb9d29b15556df053d99b4391dab2e40e9d3ddf05eafd43874ac17a",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/01-new.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/01-new.bin",
+    "bytes": 4096,
+    "source_sha256": "64b8b943dfc5d196ab300d1ecaca3012eff0ea0e247239f061e25b9077bad50d",
+    "published_sha256": "64b8b943dfc5d196ab300d1ecaca3012eff0ea0e247239f061e25b9077bad50d",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/01-old.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/01-old.bin",
+    "bytes": 4096,
+    "source_sha256": "2010606fb2aaafb709d02421f1cf70ac58569cec6fbce41c65debfd290e8ffc5",
+    "published_sha256": "2010606fb2aaafb709d02421f1cf70ac58569cec6fbce41c65debfd290e8ffc5",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/02-new.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/02-new.bin",
+    "bytes": 4096,
+    "source_sha256": "e0a8d34004397bcd5405b43f8a5bdb229c03b8d52835e69ba3fc52b39b8fb2eb",
+    "published_sha256": "e0a8d34004397bcd5405b43f8a5bdb229c03b8d52835e69ba3fc52b39b8fb2eb",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/02-old.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/02-old.bin",
+    "bytes": 4096,
+    "source_sha256": "6dc1d8e55fe8789bd36579cd92ba0e0159b608f5c54029d39a3997c3dd168a6e",
+    "published_sha256": "6dc1d8e55fe8789bd36579cd92ba0e0159b608f5c54029d39a3997c3dd168a6e",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/03-new.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/03-new.bin",
+    "bytes": 4096,
+    "source_sha256": "0d69faf1dfdec24f8ec88a6056a6d5c75ed4c8fcf4f113fdf5b497babb58254a",
+    "published_sha256": "0d69faf1dfdec24f8ec88a6056a6d5c75ed4c8fcf4f113fdf5b497babb58254a",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/03-old.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/03-old.bin",
+    "bytes": 4096,
+    "source_sha256": "c57d5a107c6a7fe3eb6daa130c2f5ea6c907e1f3650a9b3c7148090347565c3c",
+    "published_sha256": "c57d5a107c6a7fe3eb6daa130c2f5ea6c907e1f3650a9b3c7148090347565c3c",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/04-new.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/04-new.bin",
+    "bytes": 4096,
+    "source_sha256": "78fb31f51e9990edefb8b51f463df0fedada1ab59f5403d736f0d3264566b671",
+    "published_sha256": "78fb31f51e9990edefb8b51f463df0fedada1ab59f5403d736f0d3264566b671",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/04-old.bin",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/04-old.bin",
+    "bytes": 4096,
+    "source_sha256": "a40e08bd2fd581bc1f1d658a2944a1d96e3d183080e31864f25b7cd8bcba0bc8",
+    "published_sha256": "a40e08bd2fd581bc1f1d658a2944a1d96e3d183080e31864f25b7cd8bcba0bc8",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/delta-netd-sockopsgate/manifest.json",
+    "path": "artifacts/deltas/delta-netd-sockopsgate/manifest.json",
+    "bytes": 1762,
+    "source_sha256": "dd47e65ab42192dacd619b95d1f7ec714809972ae7f427d557cd1c9a19ce57e5",
+    "published_sha256": "dd47e65ab42192dacd619b95d1f7ec714809972ae7f427d557cd1c9a19ce57e5",
+    "redacted": false
+  },
+  {
+    "source": "references/avbtool.py",
+    "path": "references/avbtool.py",
+    "bytes": 207502,
+    "source_sha256": "e5a664a38db623da00f080219bc0ee60a640a9dc4a872803616fae4938ac749b",
+    "published_sha256": "e5a664a38db623da00f080219bc0ee60a640a9dc4a872803616fae4938ac749b",
+    "redacted": false
+  },
+  {
+    "source": "references/boot_patch.sh",
+    "path": "references/boot_patch.sh",
+    "bytes": 6695,
+    "source_sha256": "721e879b9ebdda200796d95dbe6f8e9776cfff89b7550fdb5ca77ac87dcede17",
+    "published_sha256": "721e879b9ebdda200796d95dbe6f8e9776cfff89b7550fdb5ca77ac87dcede17",
+    "redacted": false
+  },
+  {
+    "source": "references/BpfHandler-android17-qpr2-release.cpp",
+    "path": "references/BpfHandler-android17-qpr2-release.cpp",
+    "bytes": 29377,
+    "source_sha256": "22f5238f361fdf03963ac63bf7d5b48c79ad7148d1dd1707590a3d74e80d8a22",
+    "published_sha256": "22f5238f361fdf03963ac63bf7d5b48c79ad7148d1dd1707590a3d74e80d8a22",
+    "redacted": false
+  },
+  {
+    "source": "references/BpfHandler-main.cpp",
+    "path": "references/BpfHandler-main.cpp",
+    "bytes": 21292,
+    "source_sha256": "a66b587b8190a4da22a2790f373cc1cef133aa1197673cebb4b229fad46899cc",
+    "published_sha256": "a66b587b8190a4da22a2790f373cc1cef133aa1197673cebb4b229fad46899cc",
+    "redacted": false
+  },
+  {
+    "source": "references/CommandSetting.cpp",
+    "path": "references/CommandSetting.cpp",
+    "bytes": 22873,
+    "source_sha256": "4ec893f7ec70f5b88660596d95dff6056901fee7acc1f389b51ce62add95889b",
+    "published_sha256": "4ec893f7ec70f5b88660596d95dff6056901fee7acc1f389b51ce62add95889b",
+    "redacted": false
+  },
+  {
+    "source": "references/Config.cpp",
+    "path": "references/Config.cpp",
+    "bytes": 5443,
+    "source_sha256": "4dbf6adfbe9c3876ec27fa6597e38880156dd57d046988d18add4b49bb6a6940",
+    "published_sha256": "4dbf6adfbe9c3876ec27fa6597e38880156dd57d046988d18add4b49bb6a6940",
+    "redacted": false
+  },
+  {
+    "source": "references/current-BpfUtils.h",
+    "path": "references/current-BpfUtils.h",
+    "bytes": 3922,
+    "source_sha256": "8b6d4156a845d321cf5b4a17b1ac983f6ca92a4919570a2b98b3c4ccc4d0ca19",
+    "published_sha256": "8b6d4156a845d321cf5b4a17b1ac983f6ca92a4919570a2b98b3c4ccc4d0ca19",
+    "redacted": false
+  },
+  {
+    "source": "references/DynamicSystemInstallationService.java",
+    "path": "references/DynamicSystemInstallationService.java",
+    "bytes": 28843,
+    "source_sha256": "54bf10871c3f46085a9295a21f4d280280aa718f65f36e77822addf200337ad7",
+    "published_sha256": "54bf10871c3f46085a9295a21f4d280280aa718f65f36e77822addf200337ad7",
+    "redacted": false
+  },
+  {
+    "source": "references/extract_stock_boot.py",
+    "path": "references/extract_stock_boot.py",
+    "bytes": 2324,
+    "source_sha256": "f0079241a3dee74d367543c489b095bad8a166c41d50552a1de4a580ee56b74c",
+    "published_sha256": "f0079241a3dee74d367543c489b095bad8a166c41d50552a1de4a580ee56b74c",
+    "redacted": false
+  },
+  {
+    "source": "references/extract_stock_ranges.py",
+    "path": "references/extract_stock_ranges.py",
+    "bytes": 2303,
+    "source_sha256": "2e67de3faf561471dacc825d514b2393a3a844ccdff12e19b1c1830715dfb17e",
+    "published_sha256": "2e67de3faf561471dacc825d514b2393a3a844ccdff12e19b1c1830715dfb17e",
+    "redacted": false
+  },
+  {
+    "source": "references/first_stage_mount-16.cpp",
+    "path": "references/first_stage_mount-16.cpp",
+    "bytes": 33318,
+    "source_sha256": "1035e1eb3c9cd1067b17fd2c6c5f9f59bbd7f03e27dde3e0f04103a793c0ff3c",
+    "published_sha256": "1035e1eb3c9cd1067b17fd2c6c5f9f59bbd7f03e27dde3e0f04103a793c0ff3c",
+    "redacted": false
+  },
+  {
+    "source": "references/fs_avb-16.cpp",
+    "path": "references/fs_avb-16.cpp",
+    "bytes": 23904,
+    "source_sha256": "0cf31f1d83b08913da73e963dc407d925f5cf7e6f9941f5b320a9b67bf9055aa",
+    "published_sha256": "0cf31f1d83b08913da73e963dc407d925f5cf7e6f9941f5b320a9b67bf9055aa",
+    "redacted": false
+  },
+  {
+    "source": "references/GeneralSetting.cpp",
+    "path": "references/GeneralSetting.cpp",
+    "bytes": 4610,
+    "source_sha256": "644442c147833796c8a75029aebea36d2c30c7597ff9dec87bdd80b5e13bbe78",
+    "published_sha256": "644442c147833796c8a75029aebea36d2c30c7597ff9dec87bdd80b5e13bbe78",
+    "redacted": false
+  },
+  {
+    "source": "references/gsi_tool-16.cpp",
+    "path": "references/gsi_tool-16.cpp",
+    "bytes": 26140,
+    "source_sha256": "bfcb3558a404922078c79adee4b2e70fd4afefcd13b9e2be3907a7676331a2ba",
+    "published_sha256": "bfcb3558a404922078c79adee4b2e70fd4afefcd13b9e2be3907a7676331a2ba",
+    "redacted": false
+  },
+  {
+    "source": "references/gsid-GetAvbKey.cpp",
+    "path": "references/gsid-GetAvbKey.cpp",
+    "bytes": 42602,
+    "source_sha256": "b938b9fcffb6166ec7ea0d85de10711dc8de14f1ab57836c5cc561c50c4f94a8",
+    "published_sha256": "b938b9fcffb6166ec7ea0d85de10711dc8de14f1ab57836c5cc561c50c4f94a8",
+    "redacted": false
+  },
+  {
+    "source": "references/init-README-current.md",
+    "path": "references/init-README-current.md",
+    "bytes": 51174,
+    "source_sha256": "d4b4a69f79fa84d7ccdab335b4443193394e54ba2f1b29bd0ae4e3591666937e",
+    "published_sha256": "d4b4a69f79fa84d7ccdab335b4443193394e54ba2f1b29bd0ae4e3591666937e",
+    "redacted": false
+  },
+  {
+    "source": "references/InstallationAsyncTask-16.java",
+    "path": "references/InstallationAsyncTask-16.java",
+    "bytes": 29042,
+    "source_sha256": "3224b7da422ac5f97b2aeda9635cae6a38f2b44ea7ec8f25a43ec725420ed9cc",
+    "published_sha256": "3224b7da422ac5f97b2aeda9635cae6a38f2b44ea7ec8f25a43ec725420ed9cc",
+    "redacted": false
+  },
+  {
+    "source": "references/lp-metadata-format.h",
+    "path": "references/lp-metadata-format.h",
+    "bytes": 14932,
+    "source_sha256": "6fc7d8e07bb408c94627168ad33d063e4a7eb74a233d0d5b2e6a51afb70abd88",
+    "published_sha256": "6fc7d8e07bb408c94627168ad33d063e4a7eb74a233d0d5b2e6a51afb70abd88",
+    "redacted": false
+  },
+  {
+    "source": "references/mindone-BUILD.md",
+    "path": "references/mindone-BUILD.md",
+    "bytes": 9959,
+    "source_sha256": "95796db3b6c0f4c25c252c067d6aed6fccc74141cca3488c9c9b8952b0e5d292",
+    "published_sha256": "95796db3b6c0f4c25c252c067d6aed6fccc74141cca3488c9c9b8952b0e5d292",
+    "redacted": false
+  },
+  {
+    "source": "references/mindone-PORTING.md",
+    "path": "references/mindone-PORTING.md",
+    "bytes": 4348,
+    "source_sha256": "3c1bf80e913b64854438ee9898ebb7ae6a488b4398718049b2c73d1dd6420f53",
+    "published_sha256": "3c1bf80e913b64854438ee9898ebb7ae6a488b4398718049b2c73d1dd6420f53",
+    "redacted": false
+  },
+  {
+    "source": "references/ReadPartitionCmdXML.cpp",
+    "path": "references/ReadPartitionCmdXML.cpp",
+    "bytes": 1875,
+    "source_sha256": "9f41217675ec2a5dcea2df5976a944615ca13347300d9709761857f60186e206",
+    "published_sha256": "9f41217675ec2a5dcea2df5976a944615ca13347300d9709761857f60186e206",
+    "redacted": false
+  },
+  {
+    "source": "references/sp-cli-source.cpp",
+    "path": "references/sp-cli-source.cpp",
+    "bytes": 15009,
+    "source_sha256": "2747297a0597d91362577225fd099e49eee06f1cce86c09ccfdad22480c7a496",
+    "published_sha256": "2747297a0597d91362577225fd099e49eee06f1cce86c09ccfdad22480c7a496",
+    "redacted": false
+  },
+  {
+    "source": "references/util_functions.sh",
+    "path": "references/util_functions.sh",
+    "bytes": 20022,
+    "source_sha256": "417866965cb3845c7ea085f1499393efcf65e6c7cf1321e7911a3bd7c25a6c8d",
+    "published_sha256": "417866965cb3845c7ea085f1499393efcf65e6c7cf1321e7911a3bd7c25a6c8d",
+    "redacted": false
+  },
+  {
+    "source": "references/VerificationActivity.java",
+    "path": "references/VerificationActivity.java",
+    "bytes": 4253,
+    "source_sha256": "60e53472abb939578e9d7fabcdfca06a45e1cdb91c444c4815e8148fa02b757f",
+    "published_sha256": "60e53472abb939578e9d7fabcdfca06a45e1cdb91c444c4815e8148fa02b757f",
+    "redacted": false
+  },
+  {
+    "source": "references/mkbootimg/gki/generate_gki_certificate.py",
+    "path": "references/mkbootimg/gki/generate_gki_certificate.py",
+    "bytes": 2991,
+    "source_sha256": "1bb1feec68a13da18d581aa2c631798f86f6bc10b55d587b2dd31446a0f8a203",
+    "published_sha256": "1bb1feec68a13da18d581aa2c631798f86f6bc10b55d587b2dd31446a0f8a203",
+    "redacted": false
+  },
+  {
+    "source": "references/mkbootimg/mkbootimg.py",
+    "path": "references/mkbootimg/mkbootimg.py",
+    "bytes": 26667,
+    "source_sha256": "37d84b3d162e0bc62e36c1f4e1c63c85ea0caa9f29be023eb2f8efe006ad948c",
+    "published_sha256": "37d84b3d162e0bc62e36c1f4e1c63c85ea0caa9f29be023eb2f8efe006ad948c",
+    "redacted": false
+  },
+  {
+    "source": "references/mkbootimg/unpack_bootimg.py",
+    "path": "references/mkbootimg/unpack_bootimg.py",
+    "bytes": 23223,
+    "source_sha256": "a9d260978a63bd06a24b6347e7dee8a28ff96639793caea15dff6aa491316308",
+    "published_sha256": "a9d260978a63bd06a24b6347e7dee8a28ff96639793caea15dff6aa491316308",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/mindone-kernel/COPYING",
+    "path": "references/mindone/COPYING",
+    "bytes": 516,
+    "source_sha256": "50881a64a45e9f6bb37c1b389c97f3d360ffb7be417c519bfb7ab45f90c4b678",
+    "published_sha256": "50881a64a45e9f6bb37c1b389c97f3d360ffb7be417c519bfb7ab45f90c4b678",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/mindone-kernel/README.md",
+    "path": "references/mindone/README.md",
+    "bytes": 16281,
+    "source_sha256": "2aab4021203be4634e7f8163c96df0b12623e986c4bcbe0c3e81c747b2444627",
+    "published_sha256": "2aab4021203be4634e7f8163c96df0b12623e986c4bcbe0c3e81c747b2444627",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/mindone-kernel/CONTRIBUTING.md",
+    "path": "references/mindone/CONTRIBUTING.md",
+    "bytes": 2467,
+    "source_sha256": "acb64a66a47ed432560aa49d98b2b1d229a0c665c36b2af6b50d9f9f277e4cfc",
+    "published_sha256": "acb64a66a47ed432560aa49d98b2b1d229a0c665c36b2af6b50d9f9f277e4cfc",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/mindone-kernel/mindone/modules/mtk_pmic_keys/mtk_pmic_keys.c",
+    "path": "references/mindone/mtk_pmic_keys/mtk_pmic_keys.c",
+    "bytes": 12675,
+    "source_sha256": "32fae8c4e5da7c76b3f5698761901f126ad4f297cea9504c19a4c0abe707c212",
+    "published_sha256": "32fae8c4e5da7c76b3f5698761901f126ad4f297cea9504c19a4c0abe707c212",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/gki-prebuilt/kernel_aarch64_ddk_headers_archive.tar.gz",
+    "path": "artifacts/build-inputs/kernel_aarch64_ddk_headers_archive.tar.gz",
+    "bytes": 11098196,
+    "source_sha256": "442309c3fb46eb52c252eaa2759ac9a9d339dbe495450f63e92873d3fcc7bd3e",
+    "published_sha256": "442309c3fb46eb52c252eaa2759ac9a9d339dbe495450f63e92873d3fcc7bd3e",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/smoke-gki/bazel-out/k8-fastbuild/bin/common/kernel_aarch64_modules_prepare/modules_prepare_outdir.tar.gz",
+    "path": "artifacts/build-inputs/modules_prepare_outdir.tar.gz",
+    "bytes": 43898885,
+    "source_sha256": "84fa712c3713e8dc506525018461a4e48dda140d3047c40a00a0fed0bbff78b9",
+    "published_sha256": "84fa712c3713e8dc506525018461a4e48dda140d3047c40a00a0fed0bbff78b9",
+    "redacted": false
+  },
+  {
+    "source": "port-air1/mindone-kernel/mindone/modules/include/mtk_sip_svc_ext.h",
+    "path": "references/mindone/include/mtk_sip_svc_ext.h",
+    "bytes": 6285,
+    "source_sha256": "195633098389c54bf4621890dda0c765990bc2905d4f7241f602589af86591f5",
+    "published_sha256": "195633098389c54bf4621890dda0c765990bc2905d4f7241f602589af86591f5",
+    "redacted": false
+  }
+]

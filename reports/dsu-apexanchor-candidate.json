@@ -1,0 +1,14 @@
+{
+  "image": "system-air1-apexanchor-debug.img",
+  "bytes": 2105049088,
+  "sha256": "645e1bc416571c69beebdd2942505d4c15aed8c6fc34358e4d699ad3e2ffde87",
+  "gzip_bytes": 1209996355,
+  "gzip_sha256": "11366f5a3e0b072b8d5a540595ff700a1d2a61a3c8cfc31b099bfa9af9a45396",
+  "patch_va": "0xc95c",
+  "old_reference": "/proc/self/exe",
+  "new_reference": "/apex/com.android.tethering/etc/bpf/mainline/offload.o",
+  "note": "The device comparison and BPF verifier remain active; anchor is an immutable file within the same Tethering APEX.",
+  "e2fsck": 0,
+  "avb_verification": "PASS",
+  "status": "NOT BOOT TESTED"
+}

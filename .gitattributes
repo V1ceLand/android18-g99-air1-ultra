@@ -1,0 +1,2 @@
+# Preserve archival bytes and SHA256 across Windows/Linux checkouts.
+* -text

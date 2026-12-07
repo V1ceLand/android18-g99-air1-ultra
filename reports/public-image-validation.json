@@ -1,0 +1,21 @@
+{
+  "source_boot_tested_sha256": "79d8bd96ac6ecfe233dd88fadf838e1a286b47d2f944c433e9834284206708db",
+  "public_raw_sha256": "55918d9e7ddf0126296ea31b2c91f372f18955e7276bf0bc553db5c248d1da64",
+  "public_raw_bytes": 2105049088,
+  "gzip_filename": "system-air1-android18-public-experimental.img.gz",
+  "gzip_bytes": 1210027939,
+  "gzip_sha256": "ee49eeceb6ab30b895ce03eeb7561e7e31315d237cee1bebfe1043427651813d",
+  "changes": [
+    "zero adb_keys data blocks",
+    "unlink adb_keys",
+    "regenerate AVB hashtree and signature"
+  ],
+  "e2fsck": "PASS",
+  "avb_verification": "PASS: SHA256_RSA4096 vbmeta and system sha256 hashtree",
+  "removed_adb_key_scan": "ABSENT",
+  "gzip_roundtrip": "PASS",
+  "runtime_boot_tested": false,
+  "runtime_note": "Original image boot-tested; public sanitized derivative has not been boot-tested. Phone installation was cancelled.",
+  "avb_rollback_index": 1793836800,
+  "avb_build_properties_preserved": true
+}

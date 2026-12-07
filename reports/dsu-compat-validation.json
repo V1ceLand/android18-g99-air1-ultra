@@ -1,0 +1,9 @@
+{
+  "gzip_bytes": 1209970645,
+  "gzip_sha256": "b5ff9b2a98ad8ac571f4d618a4826203bf9f421d9cfc832ce7436f0455efac0c",
+  "decompressed_bytes": 2105049088,
+  "decompressed_sha256": "c6016857555dcd79c170fe42c200e3e108bbee15dc5bd1ab3e87afc2fd929bb5",
+  "e2fsck": "exit 0",
+  "avb_verify": "footer and sha256 hashtree passed",
+  "runtime": "not tested"
+}

@@ -1,0 +1,41 @@
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3721 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100rot_
+NetBpfLoad: Tethering APEX version 380299999ne
+NetBpfLoad: Android 26Q3 requires kernel 5.15.
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100eli
+NetBpfLoad: Tethering APEX version 380299999 858
+NetBpfLoad: Android 26Q3 requires kernel 5.15.xt
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 re
+NetBpfLoad: Tethering APEX version 380299999
+NetBpfLoad: Android 26Q3 requires kernel 5.15.5 
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100verd
+NetBpfLoad: Tethering APEX version 380299999ed -e
+NetBpfLoad: Android 26Q3 requires kernel 5.15.ysf
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:10032s
+NetBpfLoad: Tethering APEX version 380299999battt
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800atus:u
+NetBpfLoad: libbpf: Failed to bump RLIMIT_MEMLOCK (err = -EPERM), you might need to do it explicitly!to_w
+NetBpfLoad: Loaded object: /apex/com.android.tethering/etc/bpf/mainline/offload.o audit(x
+NetBpfLoad: Loaded object: /apex/com.android.tethering/etc/bpf/mainline/test.o/ey
+NetBpfLoad: Loaded object: /apex/com.android.tethering/etc/bpf/mainline/clatd.ocz
+NetBpfLoad: Loaded object: /apex/com.android.tethering/etc/bpf/mainline/dscpPolicy.o } f{
+NetBpfLoad: Loaded object: /apex/com.android.tethering/etc/bpf/mainline/netd.oit|
+NetBpfLoad: Loaded total objects took 117 msrmis}
+NetBpfLoad: done, transferring control to uprobestatsbpfload.0-c~
+NetBpfLoad: success.it" V!
+init: starting service 'netd1shot'...u:o[!
+init: ... started service 'netd1shot' has pid 1053th="/d]!
+init: SVC_EXEC service 'netd1shot' pid 1053 (uid 0 gid 0+1 context default) started; waiting...c^!
+NetdUpdatable: libnetd_updatable_init: Initializingudit(`!
+NetdUpdatable: libnetd_updatable_init: Failed: 26Q3+ platform with kernel version < 5.15.0 is unsupported12879 sa!
+init: Service 'netd1shot' (pid 1053) received SIGABRT waiting took 0.099000 seconds" inoh!
+init: Sending SIGKILL to service 'netd1shot' (pid 1053) process group...i!
+init: Service netd1shot has 'reboot_on_failure' option and failed, shutting down system.k!
+init: Got shutdown_command 'reboot,netd1shot-fail' Calling HandlePowerctlMessage()permisn!
+init: Reboot start, reason: reboot,netd1shot-fail, reboot_target: netd1shot-failr!
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3801 kver:50a0095 (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100
+NetBpfLoad: Tethering APEX version 380299999o_in
+NetBpfLoad: Android 26Q3 requires kernel 5.15.-a

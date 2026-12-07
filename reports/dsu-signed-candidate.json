@@ -1,0 +1,11 @@
+{
+  "image": "system-air1-signed-debug.img",
+  "bytes": 2105049088,
+  "sha256": "9ed86b285532e528ad92ed22c58f00b7e98aface9299dafbbe942c5d1e2d2a3f",
+  "algorithm": "SHA256_RSA4096",
+  "rollback_index": 1793836800,
+  "filesystem_bytes": 2071744512,
+  "filesystem_unchanged_sha256": "2752d9ccde3974666c4e97635584b19b99e158bef278c991c3befca5effed064",
+  "note": "Local development signature only; not a Google production signature. No bootloader keys changed.",
+  "status": "DIAGNOSTIC - NOT BOOT TESTED"
+}

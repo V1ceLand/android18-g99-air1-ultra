@@ -1,0 +1,96 @@
+stock.dts: Warning (reg_format): /soc/i2c@11017000/rt5133@18:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+stock.dts: Warning (reg_format): /soc/i2c@11017000/mt6370@34:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+stock.dts: Warning (reg_format): /soc/i2c@1101a000/gate_ic@11:reg: property has invalid length (4 bytes) (#address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /cam_mem:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camisp_legacy@1a000000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /cam1_legacy@1a030000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /cam2_legacy@1a050000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camsv2_legacy@1a092000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camsv3_legacy@1a093000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camsv4_legacy@1a094000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camsv5_legacy@1a095000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camsv6_legacy@1a096000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /camsv7_legacy@1a097000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/mtk_iommu_test0:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/mtk_iommu_test1:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/mtk_iommu_test2:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/imgsys_config@15020000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/vdec_fmt@16080000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/jpgenc@17030000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/aie@1b001000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/rsc@1b003000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/vcu@16000000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/vdec@16000000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/venc@17000000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (dma_ranges_format): /soc/mdpsys_config@1f000000:dma-ranges: "dma-ranges" property has invalid length (24 bytes) (parent #address-cells == 2, child #address-cells == 2, #size-cells == 1)
+stock.dts: Warning (unit_address_vs_reg): /memory: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /interrupt-controller: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /thermal-zones/soc_max/trips/soc_max_crit@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /thermal-zones/gpu2/trips/trip-point@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /mtk_composite_v4l2_1/port@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /mtk_composite_v4l2_1/port@1: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/dfd_mcu@0c530000: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/bus_parity: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/pinctrl: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/pinctrl/mmc0@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/pinctrl/mmc0@1: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/pinctrl/mmc1@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/pinctrl/mmc1@1: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/kd_camera_hw1@1a004000: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/pwrap@10026000/mt6366/mt6358-efuse/mt6366_e_data: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/pwrap@10026000/mt6366/mt6358rtc/fg_init: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/pwrap@10026000/mt6366/mt6358rtc/fg_soc: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/pwrap@10026000/mt6366/mt6358rtc/ext_32k: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/pwraphal@10026000: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/md_power_o1: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/mddriver: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/ccci_scp: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/i2c@11017000/mt6370@34/flashlight/led@0/port@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/i2c@11017000/mt6370@34/flashlight/led@1/port@1: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/efuse@11c10000/u2_phy_data: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/efuse@11c10000/data1: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/efuse@11c10000/data2: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/efuse@11c10000/lkg: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/gpufreq: node has a reg or ranges property, but no unit name
+stock.dts: Warning (unit_address_vs_reg): /soc/mtkfb@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/mtk_iommu_fake_aie@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/vcp@1ec00000: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/extcon_usb/port/endpoint@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/usb0@11200000/port/endpoint@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/usb-phy@11f40000: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /soc/usb-phy/usb-phy@0: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_vs_reg): /gps@18c00000: node has a unit name, but no reg or ranges property
+stock.dts: Warning (unit_address_format): /cpus/cpu@000: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cpus/cpu@001: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cpus/cpu@002: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cpus/cpu@003: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cpus/cpu@004: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cpus/cpu@005: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /therm_intf@00114000: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /qos@0011bb00: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cm_mgr@0c530000: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /mcupm@0c540000: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /cpuhvfs@00114400: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /mtk_lpm/cpupm-sysram@0011b000: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /mtk_lpm/mcusys-ctrl@0c53a000: unit name should not have leading 0s
+stock.dts: Warning (unit_address_format): /mtk_lpm/lpm_sysram@0011b500: unit name should not have leading 0s
+stock.dts: Warning (pci_device_reg): Failed prerequisite 'reg_format'
+stock.dts: Warning (pci_device_bus_num): Failed prerequisite 'reg_format'
+stock.dts: Warning (simple_bus_reg): Failed prerequisite 'reg_format'
+stock.dts: Warning (i2c_bus_bridge): /soc/i2c@11017000: incorrect #address-cells for I2C bus
+stock.dts: Warning (i2c_bus_bridge): /soc/i2c@11017000: incorrect #size-cells for I2C bus
+stock.dts: Warning (i2c_bus_bridge): /soc/i2c@1101a000: incorrect #address-cells for I2C bus
+stock.dts: Warning (i2c_bus_bridge): /soc/i2c@1101a000: incorrect #size-cells for I2C bus
+stock.dts: Warning (i2c_bus_reg): Failed prerequisite 'reg_format'
+stock.dts: Warning (i2c_bus_reg): Failed prerequisite 'i2c_bus_bridge'
+stock.dts: Warning (spi_bus_reg): Failed prerequisite 'reg_format'
+stock.dts: Warning (avoid_default_addr_size): /soc/i2c@11017000/rt5133@18: Relying on default #address-cells value
+stock.dts: Warning (avoid_default_addr_size): /soc/i2c@11017000/rt5133@18: Relying on default #size-cells value
+stock.dts: Warning (avoid_default_addr_size): /soc/i2c@11017000/mt6370@34: Relying on default #address-cells value
+stock.dts: Warning (avoid_default_addr_size): /soc/i2c@11017000/mt6370@34: Relying on default #size-cells value
+stock.dts: Warning (avoid_default_addr_size): /soc/i2c@1101a000/gate_ic@11: Relying on default #address-cells value
+stock.dts: Warning (avoid_default_addr_size): /soc/i2c@1101a000/gate_ic@11: Relying on default #size-cells value
+stock.dts: Warning (avoid_unnecessary_addr_size): Failed prerequisite 'avoid_default_addr_size'
+stock.dts: Warning (unique_unit_address): Failed prerequisite 'avoid_default_addr_size'
+stock.dts: Warning (gpios_property): /__symbols__:gpio: property size (19) is invalid, expected multiple of 4
+stock.dts: Warning (interrupts_property): /soc/pwrap@10026000:#interrupt-cells: size is (12), expected multiple of 16

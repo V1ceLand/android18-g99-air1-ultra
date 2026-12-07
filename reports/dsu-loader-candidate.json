@@ -1,0 +1,26 @@
+{
+  "image": "system-air1-loader510-debug.img",
+  "bytes": 2105049088,
+  "sha256": "d9429d89a3ca6563883e5d9915c19a023e1c1574ae0858ec4a4c99b0d9154ccd",
+  "loader_patches": [
+    {
+      "va": "0x92a8",
+      "before": "w8, #0x50e",
+      "after": "w8, #0x509"
+    },
+    {
+      "va": "0x92d0",
+      "before": "w8, #0x600",
+      "after": "w8, #0x509"
+    }
+  ],
+  "bpf_profile_restored": "38.0",
+  "loader_before_sha256": "7cd92bd4f85fb2b5e0aaa0f8bcc82ddd821ccb6087d4c3a5e0607f5779f7168e",
+  "loader_after_sha256": "0270bab03f796f481c4d698e997a79743ff9434a0fc4c8bc38963cd04c62b14b",
+  "status": "EXPERIMENTAL - NOT BOOT TESTED",
+  "limits": [
+    "No BPF program or kernel-feature validation bypassed.",
+    "APEX on-disk contents and signature unchanged; init bind-mounts the test executable.",
+    "SELinux remains enforcing; bind mount needs runtime validation."
+  ]
+}

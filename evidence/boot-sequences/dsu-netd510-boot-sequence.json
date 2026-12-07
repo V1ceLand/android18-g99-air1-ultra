@@ -1,0 +1,104 @@
+[
+  {
+    "adb": "connected",
+    "ro.system.build.fingerprint": "IIIF150/Air1_Ultra_RU/Air1_Ultra:12/SP1A.210812.016/1692672298:user/release-keys",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.preview_sdk": "0",
+    "ro.build.version.codename": "REL",
+    "sys.boot_completed": "1",
+    "init.svc.bootanim": "stopped",
+    "init.svc.zygote": "running",
+    "init.svc.netd": "running",
+    "ro.debuggable": "0",
+    "sys.boot.reason": "reboot,netd1shot-fail"
+  },
+  {
+    "adb": "connected",
+    "ro.system.build.fingerprint": "IIIF150/Air1_Ultra_RU/Air1_Ultra:12/SP1A.210812.016/1692672298:user/release-keys",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.preview_sdk": "0",
+    "ro.build.version.codename": "REL",
+    "sys.boot_completed": "1",
+    "init.svc.bootanim": "stopped",
+    "init.svc.zygote": "stopped",
+    "init.svc.netd": "stopped",
+    "ro.debuggable": "0",
+    "sys.boot.reason": "reboot,netd1shot-fail"
+  },
+  {
+    "adb": "connected"
+  },
+  {
+    "adb": "unavailable",
+    "devices": "List of devices attached"
+  },
+  {
+    "adb": "connected",
+    "ro.system.build.fingerprint": "Android/generic_system/generic:DEV/DP21.261120.006/17058340:user/release-keys",
+    "ro.build.version.release": "17",
+    "ro.build.version.sdk": "37",
+    "ro.build.version.preview_sdk": "3801",
+    "ro.build.version.codename": "DEV",
+    "sys.boot_completed": "",
+    "init.svc.bootanim": "",
+    "init.svc.zygote": "",
+    "init.svc.netd": "",
+    "ro.debuggable": "1",
+    "sys.boot.reason": "hang_detect"
+  },
+  {
+    "adb": "connected"
+  },
+  {
+    "adb": "unavailable",
+    "devices": "List of devices attached"
+  },
+  {
+    "adb": "connected",
+    "ro.system.build.fingerprint": "IIIF150/Air1_Ultra_RU/Air1_Ultra:12/SP1A.210812.016/1692672298:user/release-keys",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.preview_sdk": "0",
+    "ro.build.version.codename": "REL",
+    "sys.boot_completed": "",
+    "init.svc.bootanim": "running",
+    "init.svc.zygote": "running",
+    "init.svc.netd": "running",
+    "ro.debuggable": "0",
+    "sys.boot.reason": "reboot,netd1shot-fail"
+  },
+  {
+    "adb": "unavailable",
+    "devices": "List of devices attached"
+  },
+  {
+    "adb": "connected",
+    "ro.system.build.fingerprint": "IIIF150/Air1_Ultra_RU/Air1_Ultra:12/SP1A.210812.016/1692672298:user/release-keys",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.preview_sdk": "0",
+    "ro.build.version.codename": "REL",
+    "sys.boot_completed": "1",
+    "init.svc.bootanim": "stopped",
+    "init.svc.zygote": "running",
+    "init.svc.netd": "running",
+    "ro.debuggable": "0",
+    "sys.boot.reason": "reboot,netd1shot-fail"
+  },
+  {
+    "adb": "connected",
+    "ro.system.build.fingerprint": "IIIF150/Air1_Ultra_RU/Air1_Ultra:12/SP1A.210812.016/1692672298:user/release-keys",
+    "ro.build.version.release": "16",
+    "ro.build.version.sdk": "36",
+    "ro.build.version.preview_sdk": "0",
+    "ro.build.version.codename": "REL",
+    "sys.boot_completed": "1",
+    "init.svc.bootanim": "stopped",
+    "init.svc.zygote": "running",
+    "init.svc.netd": "running",
+    "ro.debuggable": "0",
+    "sys.boot.reason": "reboot,netd1shot-fail"
+  }
+]

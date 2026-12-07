@@ -1,0 +1,3322 @@
+[
+  {
+    "name": "acct",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "apex",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "bin",
+    "size": 11,
+    "mode": "0o120644"
+  },
+  {
+    "name": "bugreports",
+    "size": 50,
+    "mode": "0o120644"
+  },
+  {
+    "name": "config",
+    "size": 0,
+    "mode": "0o40555"
+  },
+  {
+    "name": "d",
+    "size": 17,
+    "mode": "0o120644"
+  },
+  {
+    "name": "data",
+    "size": 0,
+    "mode": "0o40771"
+  },
+  {
+    "name": "data_mirror",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "debug_ramdisk",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "default.prop",
+    "size": 12,
+    "mode": "0o120600"
+  },
+  {
+    "name": "dev",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "etc",
+    "size": 11,
+    "mode": "0o120644"
+  },
+  {
+    "name": "first_stage_ramdisk",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "first_stage_ramdisk/fstab.emmc",
+    "size": 4387,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/fstab.mt6789",
+    "size": 4936,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "first_stage_ramdisk/system/bin",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "first_stage_ramdisk/system/bin/e2fsck",
+    "size": 239576,
+    "mode": "0o100755"
+  },
+  {
+    "name": "first_stage_ramdisk/system/bin/linker64",
+    "size": 1776168,
+    "mode": "0o100755"
+  },
+  {
+    "name": "first_stage_ramdisk/system/bin/linker_asan64",
+    "size": 8,
+    "mode": "0o120644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/bin/snapuserd",
+    "size": 848368,
+    "mode": "0o100755"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/ld-android.so",
+    "size": 9392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libbase.so",
+    "size": 242992,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libc++.so",
+    "size": 700392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libc.so",
+    "size": 1008952,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libdl.so",
+    "size": 13728,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libext2_blkid.so",
+    "size": 48816,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libext2_com_err.so",
+    "size": 15208,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libext2_e2p.so",
+    "size": 33368,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libext2_quota.so",
+    "size": 57760,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libext2_uuid.so",
+    "size": 19144,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libext2fs.so",
+    "size": 351208,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/liblog.so",
+    "size": 62168,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libm.so",
+    "size": 221048,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libsparse.so",
+    "size": 37040,
+    "mode": "0o100644"
+  },
+  {
+    "name": "first_stage_ramdisk/system/lib64/libz.so",
+    "size": 98000,
+    "mode": "0o100644"
+  },
+  {
+    "name": "init",
+    "size": 16,
+    "mode": "0o120750"
+  },
+  {
+    "name": "init.recovery.mt6789.rc",
+    "size": 454,
+    "mode": "0o100750"
+  },
+  {
+    "name": "lib",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "lib/modules",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "lib/modules/8250_mtk.ko",
+    "size": 33640,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/adapter_class.ko",
+    "size": 30392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/aee_aed.ko",
+    "size": 156584,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/aee_hangdet.ko",
+    "size": 54208,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/aee_rs.ko",
+    "size": 19408,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/ai_device_check.ko",
+    "size": 21712,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/arm_dsu_pmu.ko",
+    "size": 38392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/blocktag.ko",
+    "size": 124664,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/bootprof.ko",
+    "size": 41240,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/cache-parity.ko",
+    "size": 38520,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/cfg80211.ko",
+    "size": 2057040,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/charger_class.ko",
+    "size": 82296,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-bringup.ko",
+    "size": 15328,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-chk-mt6789.ko",
+    "size": 36648,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-common.ko",
+    "size": 263560,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-dbg-mt6789.ko",
+    "size": 24960,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-disable-unused.ko",
+    "size": 15352,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-fmeter-mt6789.ko",
+    "size": 41560,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-audiosys.ko",
+    "size": 16464,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-bus.ko",
+    "size": 23984,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-cam.ko",
+    "size": 16608,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-disp_dsc.ko",
+    "size": 12880,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-i2c.ko",
+    "size": 14704,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-img.ko",
+    "size": 15232,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-impen.ko",
+    "size": 13392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-mfgcfg.ko",
+    "size": 12856,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-mmsys.ko",
+    "size": 20080,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789-vcodec.ko",
+    "size": 15648,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clk-mt6789.ko",
+    "size": 61000,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/clkbuf.ko",
+    "size": 217616,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/cmdq-platform-mt6789.ko",
+    "size": 13624,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/cmdq_helper_inf.ko",
+    "size": 20584,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/cqhci.ko",
+    "size": 78200,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/dbgtop-drm.ko",
+    "size": 22672,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/device-apc-common.ko",
+    "size": 99208,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/device-apc-mt6789.ko",
+    "size": 82488,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/emi-mpu.ko",
+    "size": 43104,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/emi.ko",
+    "size": 67544,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/extcon-mtk-usb.ko",
+    "size": 33880,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/extdev_io_class.ko",
+    "size": 23344,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/hl7138.ko",
+    "size": 61128,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/i2c-mt65xx.ko",
+    "size": 86600,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/industrialio-triggered-buffer.ko",
+    "size": 13776,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/iommu_debug.ko",
+    "size": 237936,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/iommu_secure.ko",
+    "size": 54704,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/iommu_test.ko",
+    "size": 9328,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/irq-dbg.ko",
+    "size": 14336,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/isee.ko",
+    "size": 377344,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/kfifo_buf.ko",
+    "size": 17560,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/leds-mt6370-rgb.ko",
+    "size": 28536,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/leds-mtk-disp.ko",
+    "size": 18944,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/leds-mtk-pwm.ko",
+    "size": 16424,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/leds-mtk.ko",
+    "size": 35752,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/load_track.ko",
+    "size": 22216,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/log_store.ko",
+    "size": 41104,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mac80211.ko",
+    "size": 2095616,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mcDrvModule.ko",
+    "size": 386496,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mediatek-cpufreq-hw.ko",
+    "size": 28232,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mediatek-drm.ko",
+    "size": 5677624,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/meta.ko",
+    "size": 72056,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mkp.ko",
+    "size": 108856,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mmprofile.ko",
+    "size": 145432,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mmqos-common.ko",
+    "size": 56896,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mmqos-mt6789.ko",
+    "size": 22552,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/modules.alias",
+    "size": 50538,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/modules.dep",
+    "size": 19035,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/modules.load",
+    "size": 2734,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/modules.load.recovery",
+    "size": 2972,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/modules.softdep",
+    "size": 89,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/monitor_hang.ko",
+    "size": 72304,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mrdump.ko",
+    "size": 340312,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6358-accdet.ko",
+    "size": 87880,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6358-regulator.ko",
+    "size": 59848,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6358_battery.ko",
+    "size": 714280,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt635x-auxadc.ko",
+    "size": 53680,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6370-adc.ko",
+    "size": 17832,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6370-backlight.ko",
+    "size": 20200,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6370-charger.ko",
+    "size": 131464,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6370-regulator.ko",
+    "size": 23752,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6370.ko",
+    "size": 25680,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6397.ko",
+    "size": 75576,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt63xx-debug.ko",
+    "size": 16320,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6577_auxadc.ko",
+    "size": 40000,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mt6789_dcm.ko",
+    "size": 117304,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-cmdq-drv-ext.ko",
+    "size": 445520,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-cqdma.ko",
+    "size": 51296,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-dvfsrc-devfreq.ko",
+    "size": 16088,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-dvfsrc-helper.ko",
+    "size": 219664,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-dvfsrc-regulator.ko",
+    "size": 32592,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-dvfsrc.ko",
+    "size": 115072,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-emi.ko",
+    "size": 36832,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-icc-core.ko",
+    "size": 60272,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-kpd.ko",
+    "size": 26312,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mbox-mailbox.ko",
+    "size": 20880,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mbox.ko",
+    "size": 44560,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mmc-autok.ko",
+    "size": 240160,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mmc-dbg.ko",
+    "size": 66768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mmc.ko",
+    "size": 198560,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mmdvfs-debug.ko",
+    "size": 16040,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mmdvfs.ko",
+    "size": 36200,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-mml.ko",
+    "size": 921112,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-pm-domain-disable-unused.ko",
+    "size": 11800,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-pmic-keys.ko",
+    "size": 23496,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-pmic-wrap.ko",
+    "size": 112448,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-scpsys-bringup.ko",
+    "size": 14632,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-scpsys-mt6789.ko",
+    "size": 21112,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-scpsys.ko",
+    "size": 133712,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-smi-dbg.ko",
+    "size": 54192,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-smi.ko",
+    "size": 184280,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-socinfo.ko",
+    "size": 11768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-spmi-pmic.ko",
+    "size": 42432,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-swpm-perf-arm-pmu.ko",
+    "size": 22784,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk-uart-apdma.ko",
+    "size": 57256,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_battery_oc_throttling.ko",
+    "size": 35704,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_charger_algorithm_class.ko",
+    "size": 30096,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_charger_framework.ko",
+    "size": 239008,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_chg_type_det.ko",
+    "size": 28264,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_dcm.ko",
+    "size": 27872,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_disp_notify.ko",
+    "size": 15160,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_dramc.ko",
+    "size": 48560,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_dynamic_loading_throttling.ko",
+    "size": 34432,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_iommu.ko",
+    "size": 183952,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_low_battery_throttling.ko",
+    "size": 22112,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_mdpm.ko",
+    "size": 105952,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_mm_heap.ko",
+    "size": 9224,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_panel_ext.ko",
+    "size": 19256,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pbm.ko",
+    "size": 57768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pd_adapter.ko",
+    "size": 34936,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pd_charging.ko",
+    "size": 74440,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pep.ko",
+    "size": 56768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pep20.ko",
+    "size": 84360,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pep40.ko",
+    "size": 102456,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_pep50.ko",
+    "size": 172984,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_printk_ctrl.ko",
+    "size": 26992,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_rpmsg_mbox.ko",
+    "size": 18088,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_slbc.ko",
+    "size": 22168,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_sync.ko",
+    "size": 23976,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_tinysys_ipi.ko",
+    "size": 34616,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/mtk_wdt.ko",
+    "size": 29856,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/musb_boost.ko",
+    "size": 54792,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/musb_hdrc.ko",
+    "size": 733456,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/musb_main.ko",
+    "size": 13632,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/nt36672c.ko",
+    "size": 364688,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/nvmem_mtk-devinfo.ko",
+    "size": 16016,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/panel-ai-tcl-nt36672c-vdo-120hz.ko",
+    "size": 307000,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/panel-alpha-jdi-nt36672e-cphy-vdo.ko",
+    "size": 340896,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/panel-alpha-jdi-nt36672e-vdo-120hz-hfp.ko",
+    "size": 366104,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/panel-samsung-ana6705-cmd-fhdp.ko",
+    "size": 323864,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/panel-tianma-r66451-cmd-120hz.ko",
+    "size": 235728,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/panel-truly-td4330-cmd.ko",
+    "size": 109400,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pd-chk-mt6789.ko",
+    "size": 27768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pd_dbg_info.ko",
+    "size": 24552,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/phy-generic.ko",
+    "size": 25088,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/phy-mtk-tphy.ko",
+    "size": 183808,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/phy-mtk-ufs.ko",
+    "size": 35280,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pidmap.ko",
+    "size": 25288,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pinctrl-mt6789.ko",
+    "size": 150344,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pinctrl-mtk-common-v2_debug.ko",
+    "size": 34304,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pinctrl-mtk-v2.ko",
+    "size": 137592,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pmic_lbat_service.ko",
+    "size": 46432,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/pwm-mtk-disp.ko",
+    "size": 38448,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/reboot-mode.ko",
+    "size": 16584,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/regmap-spmi.ko",
+    "size": 17264,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/regulator-vibrator.ko",
+    "size": 24224,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/reset-ti-syscon.ko",
+    "size": 16168,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/rpmb-mtk.ko",
+    "size": 89704,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/rpmb.ko",
+    "size": 29008,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/rt4831a_drv.ko",
+    "size": 32936,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/rt5133-regulator.ko",
+    "size": 33624,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/rt_pd_manager.ko",
+    "size": 30248,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/rtc-mt6397.ko",
+    "size": 50856,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/sec-rng.ko",
+    "size": 14416,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/sec.ko",
+    "size": 130040,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/spi-mt65xx.ko",
+    "size": 67752,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/spmi-mtk-pmif.ko",
+    "size": 119864,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/syscon-reboot-mode.ko",
+    "size": 13576,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/system_heap.ko",
+    "size": 47840,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/tcpc_class.ko",
+    "size": 653448,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/tcpc_mt6370.ko",
+    "size": 46952,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/tcpci_late_sync.ko",
+    "size": 10544,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/teeperf.ko",
+    "size": 23912,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/tinysys-scmi.ko",
+    "size": 28712,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/ufs-mediatek-dbg.ko",
+    "size": 57568,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/ufs-mediatek-mod.ko",
+    "size": 497336,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/uload_ind.ko",
+    "size": 52544,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/v4l2-flash-led-class.ko",
+    "size": 22104,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/vcp_status.ko",
+    "size": 20472,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/zram.ko",
+    "size": 94408,
+    "mode": "0o100644"
+  },
+  {
+    "name": "lib/modules/zsmalloc.ko",
+    "size": 81696,
+    "mode": "0o100644"
+  },
+  {
+    "name": "linkerconfig",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "mnt",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "odm",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "odm/app",
+    "size": 15,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/bin",
+    "size": 15,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/etc",
+    "size": 15,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/firmware",
+    "size": 20,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/framework",
+    "size": 21,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/lib",
+    "size": 15,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/lib64",
+    "size": 17,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/overlay",
+    "size": 19,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/priv-app",
+    "size": 20,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm/usr",
+    "size": 15,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm_dlkm",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "odm_dlkm/etc",
+    "size": 17,
+    "mode": "0o120644"
+  },
+  {
+    "name": "odm_file_contexts",
+    "size": 0,
+    "mode": "0o100644"
+  },
+  {
+    "name": "odm_property_contexts",
+    "size": 0,
+    "mode": "0o100644"
+  },
+  {
+    "name": "oem",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "plat_file_contexts",
+    "size": 46652,
+    "mode": "0o100644"
+  },
+  {
+    "name": "plat_property_contexts",
+    "size": 75578,
+    "mode": "0o100644"
+  },
+  {
+    "name": "postinstall",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "proc",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "product",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "product_file_contexts",
+    "size": 0,
+    "mode": "0o100644"
+  },
+  {
+    "name": "product_property_contexts",
+    "size": 0,
+    "mode": "0o100644"
+  },
+  {
+    "name": "prop.default",
+    "size": 29628,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "res/images",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "res/images/erasing_text.png",
+    "size": 30027,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/error_text.png",
+    "size": 21546,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/fastbootd.png",
+    "size": 4607,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/font.png",
+    "size": 14431,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/icon_error.png",
+    "size": 19306,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/installing_security_text.png",
+    "size": 70491,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/installing_text.png",
+    "size": 62100,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00000.png",
+    "size": 3301,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00001.png",
+    "size": 3239,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00002.png",
+    "size": 3255,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00003.png",
+    "size": 3315,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00004.png",
+    "size": 3365,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00005.png",
+    "size": 3284,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00006.png",
+    "size": 3252,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00007.png",
+    "size": 3297,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00008.png",
+    "size": 3389,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00009.png",
+    "size": 3330,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00010.png",
+    "size": 3286,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00011.png",
+    "size": 3212,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00012.png",
+    "size": 3249,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00013.png",
+    "size": 3313,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00014.png",
+    "size": 3147,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00015.png",
+    "size": 3274,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00016.png",
+    "size": 3277,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00017.png",
+    "size": 3151,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00018.png",
+    "size": 3138,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00019.png",
+    "size": 3246,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00020.png",
+    "size": 3234,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00021.png",
+    "size": 3279,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00022.png",
+    "size": 3095,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00023.png",
+    "size": 3149,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00024.png",
+    "size": 3237,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00025.png",
+    "size": 3079,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00026.png",
+    "size": 3172,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00027.png",
+    "size": 3181,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00028.png",
+    "size": 3161,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00029.png",
+    "size": 3257,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00030.png",
+    "size": 3266,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00031.png",
+    "size": 3198,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00032.png",
+    "size": 3340,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00033.png",
+    "size": 3395,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00034.png",
+    "size": 3204,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00035.png",
+    "size": 3359,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00036.png",
+    "size": 3292,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00037.png",
+    "size": 3329,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00038.png",
+    "size": 3462,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00039.png",
+    "size": 3308,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00040.png",
+    "size": 3486,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00041.png",
+    "size": 3437,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00042.png",
+    "size": 3428,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00043.png",
+    "size": 3550,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00044.png",
+    "size": 3592,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00045.png",
+    "size": 3555,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00046.png",
+    "size": 3702,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00047.png",
+    "size": 3475,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00048.png",
+    "size": 3328,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00049.png",
+    "size": 3517,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00050.png",
+    "size": 3472,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00051.png",
+    "size": 3557,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00052.png",
+    "size": 3594,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00053.png",
+    "size": 3509,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00054.png",
+    "size": 3427,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00055.png",
+    "size": 3453,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00056.png",
+    "size": 3394,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00057.png",
+    "size": 3450,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00058.png",
+    "size": 3355,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00059.png",
+    "size": 3473,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00060.png",
+    "size": 3326,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00061.png",
+    "size": 3344,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00062.png",
+    "size": 3306,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00063.png",
+    "size": 3253,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00064.png",
+    "size": 3357,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00065.png",
+    "size": 3317,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00066.png",
+    "size": 3270,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00067.png",
+    "size": 3640,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00068.png",
+    "size": 3326,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00069.png",
+    "size": 3328,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00070.png",
+    "size": 3321,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00071.png",
+    "size": 3169,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00072.png",
+    "size": 3062,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00073.png",
+    "size": 3191,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00074.png",
+    "size": 3199,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00075.png",
+    "size": 3187,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00076.png",
+    "size": 3112,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00077.png",
+    "size": 3147,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00078.png",
+    "size": 3289,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00079.png",
+    "size": 3101,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00080.png",
+    "size": 3252,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00081.png",
+    "size": 3288,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00082.png",
+    "size": 3144,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00083.png",
+    "size": 3346,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00084.png",
+    "size": 3327,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00085.png",
+    "size": 3344,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00086.png",
+    "size": 3323,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00087.png",
+    "size": 3306,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00088.png",
+    "size": 3368,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00089.png",
+    "size": 3195,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/loop00090.png",
+    "size": 3301,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/no_command_text.png",
+    "size": 34772,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/progress_empty.png",
+    "size": 113,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/progress_fill.png",
+    "size": 113,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/stage_empty.png",
+    "size": 322,
+    "mode": "0o100644"
+  },
+  {
+    "name": "res/images/stage_fill.png",
+    "size": 258,
+    "mode": "0o100644"
+  },
+  {
+    "name": "sdcard",
+    "size": 0,
+    "mode": "0o40777"
+  },
+  {
+    "name": "second_stage_resources",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "sepolicy",
+    "size": 1046500,
+    "mode": "0o100644"
+  },
+  {
+    "name": "storage",
+    "size": 0,
+    "mode": "0o40751"
+  },
+  {
+    "name": "sys",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/bin",
+    "size": 0,
+    "mode": "0o40751"
+  },
+  {
+    "name": "system/bin/[",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/acpi",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/adbd",
+    "size": 2108208,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/base64",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/basename",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/blockdev",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cal",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cat",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/charger",
+    "size": 74696,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/chattr",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/chcon",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/chgrp",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/chmod",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/chown",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/chroot",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/chrt",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cksum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/clear",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cmp",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/comm",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cp",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cpio",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/cut",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/date",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/dd",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/devmem",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/df",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/diff",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/dirname",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/dmesg",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/dos2unix",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/du",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/e2fsdroid",
+    "size": 28800,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/echo",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/egrep",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/env",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/expand",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/expr",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/fallocate",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/false",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/fastbootd",
+    "size": 1240072,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/fgrep",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/file",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/find",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/flock",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/fmt",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/free",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/fsync",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/getconf",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/getenforce",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/getevent",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/getprop",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/grep",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/groups",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/gunzip",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/gzip",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/head",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/hostname",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/hwclock",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/i2cdetect",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/i2cdump",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/i2cget",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/i2cset",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/iconv",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/id",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ifconfig",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/init",
+    "size": 1996056,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/inotifyd",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/insmod",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/install",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ionice",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/iorenice",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/kill",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/killall",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/linker64",
+    "size": 1776168,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/linker_asan64",
+    "size": 8,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ln",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/load_policy",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/log",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/logname",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/losetup",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ls",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/lsattr",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/lsmod",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/lsof",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/lspci",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/lsusb",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/make_f2fs",
+    "size": 119608,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/md5sum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/microcom",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/minadbd",
+    "size": 198704,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/mkdir",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mke2fs",
+    "size": 70576,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/mkfifo",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mkfs.ext2",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mkfs.ext3",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mkfs.ext4",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mknod",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mkswap",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mktemp",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/modinfo",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/modprobe",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/more",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mount",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mountpoint",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/mtk_plpath_utils",
+    "size": 54912,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/mv",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/nc",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/netcat",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/netstat",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/nice",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/nl",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/nohup",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/nproc",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/nsenter",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/od",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/paste",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/patch",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/pgrep",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/pidof",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/pkill",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/pmap",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/printenv",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/printf",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ps",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/pwd",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/readelf",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/readlink",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/realpath",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/reboot",
+    "size": 11064,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/recovery",
+    "size": 1846680,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/renice",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/restorecon",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/rm",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/rmdir",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/rmmod",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/rtcwake",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/runcon",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sed",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sendevent",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/seq",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/setenforce",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/setprop",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/setsid",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sh",
+    "size": 307696,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/sha1sum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sha224sum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sha256sum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sha384sum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sha512sum",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sleep",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/snapuserd",
+    "size": 848368,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/sort",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/split",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/start",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/stat",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/stop",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/strings",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/stty",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/swapoff",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/swapon",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sync",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/sysctl",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/tac",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/tail",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/tar",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/taskset",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/tee",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/test",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/time",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/timeout",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/toolbox",
+    "size": 122832,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/top",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/touch",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/toybox",
+    "size": 494728,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/tr",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/true",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/truncate",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/tty",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ueventd",
+    "size": 4,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ulimit",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/umount",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/uname",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/uniq",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/unix2dos",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/unlink",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/unshare",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/unzip",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/update_engine_sideload",
+    "size": 2194296,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/uptime",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/usleep",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/uudecode",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/uuencode",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/uuidgen",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/vmstat",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/watch",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/watchdogd",
+    "size": 15776,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/bin/wc",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/which",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/whoami",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/xargs",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/xxd",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/yes",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/zcat",
+    "size": 6,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/zipinfo",
+    "size": 7,
+    "mode": "0o120755"
+  },
+  {
+    "name": "system/bin/ziptool",
+    "size": 28640,
+    "mode": "0o100755"
+  },
+  {
+    "name": "system/etc",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/etc/cgroups.json",
+    "size": 111,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/init",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/etc/init/hw",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/etc/init/hw/init.rc",
+    "size": 6003,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/init/mtk-plpath-utils.rc",
+    "size": 1350,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/init/snapuserd.rc",
+    "size": 178,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/ld.config.txt",
+    "size": 238,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/mke2fs.conf",
+    "size": 1157,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/recovery.fstab",
+    "size": 4936,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/security",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/etc/security/otacerts.zip",
+    "size": 1198,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/etc/ueventd.rc",
+    "size": 3084,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 97160,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 88728,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 89496,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 93800,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 85096,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 10496,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 158416,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/REDACTED_EMAIL",
+    "size": 154864,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/hw",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "system/lib64/hw/REDACTED_EMAIL",
+    "size": 138808,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/hw/REDACTED_EMAIL",
+    "size": 15984,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/hw/REDACTED_EMAIL",
+    "size": 77408,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/hw/REDACTED_EMAIL",
+    "size": 94248,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/ld-android.so",
+    "size": 9392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libadb_protos.so",
+    "size": 149752,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libadbd_auth.so",
+    "size": 250696,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libadbd_fs.so",
+    "size": 27712,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libasyncio.so",
+    "size": 10416,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libbacktrace.so",
+    "size": 159640,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libbase.so",
+    "size": 242992,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libbootloader_message.so",
+    "size": 107856,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libc++.so",
+    "size": 700392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libc.so",
+    "size": 1008952,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libcgrouprc.so",
+    "size": 15504,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libcrypto.so",
+    "size": 1224144,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libcrypto_utils.so",
+    "size": 10584,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libcutils.so",
+    "size": 69584,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libdl.so",
+    "size": 13728,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2_blkid.so",
+    "size": 48816,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2_com_err.so",
+    "size": 15208,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2_e2p.so",
+    "size": 33368,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2_misc.so",
+    "size": 19392,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2_quota.so",
+    "size": 57760,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2_uuid.so",
+    "size": 19144,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext2fs.so",
+    "size": 351208,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libext4_utils.so",
+    "size": 15136,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libfec.so",
+    "size": 78064,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libfs_mgr.so",
+    "size": 509848,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libfusesideload.so",
+    "size": 52984,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libgsi.so",
+    "size": 15040,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libhardware.so",
+    "size": 10728,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libhidl-gen-utils.so",
+    "size": 57248,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libhidlbase.so",
+    "size": 694688,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libjsoncpp.so",
+    "size": 199056,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libkeyutils.so",
+    "size": 10400,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/liblog.so",
+    "size": 62168,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/liblogwrap.so",
+    "size": 19440,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/liblp.so",
+    "size": 165512,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/liblzma.so",
+    "size": 160368,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libm.so",
+    "size": 221048,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libmtk_bsg.so",
+    "size": 91432,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libpackagelistparser.so",
+    "size": 10632,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libpcre2.so",
+    "size": 335896,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libpng.so",
+    "size": 230688,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libprocessgroup.so",
+    "size": 330768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libprocessgroup_setup.so",
+    "size": 32224,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libprotobuf-cpp-lite.so",
+    "size": 482432,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/librecovery_ui.so",
+    "size": 330008,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/librecovery_ui_ext.so",
+    "size": 11288,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libselinux.so",
+    "size": 101024,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libsparse.so",
+    "size": 37040,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libsquashfs_utils.so",
+    "size": 10552,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libtinyxml2.so",
+    "size": 112776,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libunwindstack.so",
+    "size": 534656,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libutils.so",
+    "size": 108544,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libz.so",
+    "size": 98000,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system/lib64/libziparchive.so",
+    "size": 79768,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system_ext",
+    "size": 18,
+    "mode": "0o120644"
+  },
+  {
+    "name": "system_ext_file_contexts",
+    "size": 2454,
+    "mode": "0o100644"
+  },
+  {
+    "name": "system_ext_property_contexts",
+    "size": 12635,
+    "mode": "0o100644"
+  },
+  {
+    "name": "tmp",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "vendor",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "vendor_dlkm",
+    "size": 0,
+    "mode": "0o40755"
+  },
+  {
+    "name": "vendor_dlkm/etc",
+    "size": 23,
+    "mode": "0o120644"
+  },
+  {
+    "name": "vendor_file_contexts",
+    "size": 83794,
+    "mode": "0o100644"
+  },
+  {
+    "name": "vendor_property_contexts",
+    "size": 38069,
+    "mode": "0o100644"
+  }
+]

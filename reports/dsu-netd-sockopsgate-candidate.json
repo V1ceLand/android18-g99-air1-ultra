@@ -1,0 +1,20 @@
+{
+  "image": "system-air1-netd-sockopsgate-debug.img",
+  "bytes": 2105049088,
+  "sha256": "79d8bd96ac6ecfe233dd88fadf838e1a286b47d2f944c433e9834284206708db",
+  "e2fsck": 0,
+  "avb_verification": "PASS",
+  "status": "NOT BOOT TESTED",
+  "before_sha256": "7d5e1b4c9d70b1d2855f6360475d3b501dcfaffd3a57207f9b3c83b19ac734ac",
+  "patches": [
+    {
+      "va": "0xc128",
+      "behavior": "Attach/query sockops only if actual kernel major.minor >=5.15"
+    },
+    {
+      "va": "0xc414",
+      "behavior": "Attach/query sockops only if actual kernel major.minor >=5.15"
+    }
+  ],
+  "note": "Android 18 has isAtLeast26Q4=true. The unsupported sockops attachment and matching query are gated on real kernel>=5.15. All other BPF attachments, queries and loopback tests remain."
+}

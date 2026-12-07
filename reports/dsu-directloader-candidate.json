@@ -1,0 +1,11 @@
+{
+  "image": "system-air1-directloader-debug.img",
+  "bytes": 2105049088,
+  "sha256": "fb8dce77a12a4493257f1b19dcb888b3bc318e6024431a11c60f06cb087d41cf",
+  "gzip_bytes": 1209996353,
+  "gzip_sha256": "89aec30c6434a59346f46a75250b083bce1bc41d7a31e16621adcf74df54ec01",
+  "e2fsck": 0,
+  "avb_verification": "PASS",
+  "reason": "expdb confirms init mounton denial prevented patched loader execution",
+  "status": "DIAGNOSTIC, NOT BOOT TESTED"
+}

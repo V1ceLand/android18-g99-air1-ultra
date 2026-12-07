@@ -1,0 +1,2 @@
+type=1400 audit(1796622668.648:337): avc:  denied  { mounton } for  comm="init" path="/apex/com.android.tethering/bin/netbpfload" dev="dm-51" ino=19 scontext=u:r:init:s0 tcontext=u:object_r:bpfloader_exec:s0 tclass=file permissive=0
+type=1400 audit(1796623748.608:337): avc:  denied  { mounton } for  comm="init" path="/apex/com.android.tethering/bin/netbpfload" dev="dm-51" ino=19 scontext=u:r:init:s0 tcontext=u:object_r:bpfloader_exec:s0 tclass=file permissive=0^

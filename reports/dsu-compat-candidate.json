@@ -1,0 +1,33 @@
+{
+  "image": "system-air1-bpf37-debug.img",
+  "bytes": 2105049088,
+  "sha256": "c6016857555dcd79c170fe42c200e3e108bbee15dc5bd1ab3e87afc2fd929bb5",
+  "changes": [
+    {
+      "path": "/system/etc/init/netbpfload.rc",
+      "blocks": [
+        103145
+      ],
+      "bytes": 3200,
+      "before_sha256": "e9aa59697deb43a21bf5954ae6a3668768989f644ad67116231842e8a196d206",
+      "after_sha256": "5df9c8ebbf39f04f50d490a6b314589e46ee6dc90246e9f0b81626c6867adeaa"
+    },
+    {
+      "path": "/system/build.prop",
+      "blocks": [
+        102416,
+        102417
+      ],
+      "bytes": 5755,
+      "before_sha256": "b2f598f573e8ea4f40ce8781fb212d73f04d6d8004dae874e01d038a06d1cdb2",
+      "after_sha256": "831136399ba2147478ef70ba6514442753e325598e8e94efd71d6e5d260645d5"
+    }
+  ],
+  "status": "EXPERIMENTAL - NOT BOOT TESTED",
+  "limits": [
+    "BPF profile 37.0 is a hypothesis; actual BPF programs and networking must be tested.",
+    "USB debugging has no authentication ONLY in this isolated DSU test image.",
+    "Unsigned AVB metadata is intended only for the already unlocked test device.",
+    "Main system, APEX signatures and Android version properties are preserved."
+  ]
+}

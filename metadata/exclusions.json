@@ -1,0 +1,10 @@
+{
+  "private_keys": "All PEM private keys, Android adbkey private files, credentials and tokens excluded.",
+  "personal_data": "Full bugreports, pmsg/ramoops/expdb dumps, notifications and Wi-Fi profiles excluded; only filtered BPF/init excerpts exported.",
+  "device_readbacks": "backup-device and both interrupted Evolution X backup jobs excluded.",
+  "physical_layout": "Per-device DSU lp_metadata, physical extent tables and mapper command files excluded.",
+  "private_gsi_images": "Original diagnostic images containing a pretrusted PC ADB public key are not suitable for public distribution. A separately sanitized public image is prepared.",
+  "duplicate_images": "Raw/gzip copies and hardlink verification aliases are represented by candidate manifests, scripts, checksums and the sanitized final image.",
+  "upstream_downloads": "Unmodified firmware downloads, GMS APKs, SP Flash Tool binaries and unfinished compiler downloads are referenced rather than redistributed.",
+  "source_checkouts": "Unmodified upstream source checkouts are recorded by URL and commit; relevant source snapshots and build scripts are included."
+}

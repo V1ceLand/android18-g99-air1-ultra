@@ -1,0 +1,25 @@
+{
+  "image": "system-air1-netd510-debug.img",
+  "bytes": 2105049088,
+  "sha256": "4c2b4413ad1edc164ad6aa3fcd653478830d73e242c6742096251858f41777b5",
+  "gzip_bytes": 1210028965,
+  "gzip_sha256": "c1d5c0bb280d98ae1ccdcc1e31b3304a8840fc5a51240f04f7998e7bd8ecca19",
+  "e2fsck": 0,
+  "avb_verification": "PASS",
+  "status": "NOT BOOT TESTED",
+  "library_patches": [
+    {
+      "va": "0xa300",
+      "before": "w8, #0x50e",
+      "after": "w8, #0x509"
+    },
+    {
+      "va": "0xa344",
+      "before": "w8, #0x600",
+      "after": "w8, #0x509"
+    }
+  ],
+  "library_sha256": "18d345280fb42e9036e110ff32ff12149823a86f684efa2642692d1bf84792d2",
+  "netd_dt_needed": "libnetd_air1.so",
+  "note": "Original signed APEX unchanged. Only netd uses the adapted copy. Version properties, BPF verifier and runtime feature probes preserved."
+}

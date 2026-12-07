@@ -1,0 +1,3739 @@
+[
+  {
+    "module": "8250_mtk",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "8250_mtk.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "adapter_class",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "adapter_class.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "adsp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "aee_aed",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "aee_hangdet",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "aee_rs",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ai_device_check",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "archcounter_timesync",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "archcounter_timesync.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "arm_dsu_pmu",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "arm_dsu_pmu.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "asix",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "GKI module",
+        "asix.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "atf_logger",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "audio_ipi",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "aw36515",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ax88179_178a",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "GKI module",
+        "ax88179_178a.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "backlight_cooling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "backlight_cooling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "bct3236",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "blocktag",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "board_temp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "bootprof",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "bt_drv_connac1x",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "bt_drv_connac1x.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "btif_drv",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "btif_drv.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "c2k_usb",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "c2k_usb_f_via_atc",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "c2k_usb_f_via_ets",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "c2k_usb_f_via_gps",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "c2k_usb_f_via_modem",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "c2k_usb_f_via_pcv",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "cache_parity",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "cache_parity.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cam_qos",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "cam_qos.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "camera_dip_isp6s",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "camera_dip_isp6s.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "camera_eeprom",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "camera_eeprom.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "camera_fdvt_isp51",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "camera_fdvt_isp51.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "camera_isp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "camera_isp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "camera_mem",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "camera_mem.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "camera_rsc_isp60",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "camera_rsc_isp60.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ccci_auxadc",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ccci_ccif",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ccci_ccif.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ccci_dpmaif",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ccci_dpmaif.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ccci_fsm_scp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ccci_fsm_scp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ccci_md_all",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ccci_md_all.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ccci_md_clk",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ccci_rtc",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ccci_util_lib",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ccci_util_lib.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ccmni",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ccmni.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cfg80211",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "cfg80211.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "charger_class",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "charger_class.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "charger_cooling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "charger_cooling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_bringup",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "clk_chk_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "clk_common",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "clk_dbg_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "clk_disable_unused",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "clk_fmeter_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_fmeter_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk-mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_audiosys",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_audiosys.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_bus",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_bus.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_cam",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_cam.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_disp_dsc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "clk_mt6789_i2c",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_i2c.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_img",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_img.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_impen",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_impen.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_mfgcfg",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_mfgcfg.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_mmsys",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_mmsys.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clk_mt6789_vcodec",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clk_mt6789_vcodec.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "clkbuf",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "clkbuf.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cmdq_helper_inf",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "cmdq_helper_inf.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cmdq_platform_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "cmdq_platform_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cmdq_sec_drv",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "cmdq_sec_drv.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cmdq_test",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "connadp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "connadp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "connfem",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "cpudvfs",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "cpudvfs.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "cpufreq_sugov_ext",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "cpuqos_v3",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "cqhci",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "cqhci.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "dbgtop_drm",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "device_apc_common",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "device_apc_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "devmpu",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "emi",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "emi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "emi_mpu",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "extcon_mtk_usb",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "extcon_mtk_usb.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "extdev_io_class",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "fhctl",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "fhctl.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "flashlight",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "flashlight.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "fm78100",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "fmradio_drv_mt6631_6635",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "focaltech_fp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "fpsgo",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ged",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "ged.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gps_drv_stp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gps_drv_stp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gps_pwr",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gps_pwr.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gpueb",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "gt9886",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "gz_ipc_mod",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gz_ipc_mod.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gz_irq_mod",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gz_irq_mod.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gz_log_mod",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "gz_main_mod",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gz_main_mod.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gz_trusty_mod",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gz_trusty_mod.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gz_tz_system",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gz_tz_system.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "gz_virtio_mod",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "gz_virtio_mod.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "hf_manager",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "hf_manager.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "hl5280_i2c",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "hl7138",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "i2c_mt65xx",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "i2c_mt65xx.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "imgsensor_isp6s",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "imgsensor_isp6s.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "industrialio_triggered_buffer",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "iommu_debug",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "iommu_debug.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "iommu_gz",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "iommu_gz.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "iommu_secure",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "iommu_secure.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "iommu_test",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "irq_dbg",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "isee",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "kfifo_buf",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "leds_mt6370_rgb",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "leds_mtk",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "leds-mtk.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "leds_mtk_disp",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "leds_mtk_disp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "leds_mtk_pwm",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "lm3643",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "load_track",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "log_store",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "log_store.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mac80211",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "main2af",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "main3af",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mainaf",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mainaf.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mali_kbase_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mali_kbase_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mali_mgm_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mali_prot_alloc_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mcDrvModule",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mcupm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mcupm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "md_cooling_all",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "md_cooling_all.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mddp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mddp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mdp_drv_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mdp_drv_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mediatek_cpufreq_hw",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "mediatek-cpufreq-hw.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mediatek_drm",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mediatek_drm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "met",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_backlight_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_emi_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_gpu_adv_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_gpu_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_ipi_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_mcupm_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_scmi_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_sspm_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "met_vcore_api",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": false,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "meta",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mkp",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mmprofile",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mmqos_common",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mmqos_common.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mmqos_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mmqos_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "monitor_hang",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mrdump",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6358_accdet",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6358_accdet.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt6358_battery",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6358_battery.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt6358_regulator",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6358_regulator.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt635x_auxadc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt635x_auxadc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt6370",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6370_adc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6370_backlight",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6370_charger",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6370_flashlight_v4l2",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6370_regulator",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6397",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6397.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt63xx_debug",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt63xx_oc_debug",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mt6577_auxadc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6577_auxadc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt6789_dcm",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6789_dcm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mt6789_mt6366",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mt6789_mt6366.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_afe_external",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_afe_external.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_battery_oc_throttling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_battery_oc_throttling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_bp_thl",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_bp_thl.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_btcvsd",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_btcvsd.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_charger_algorithm_class",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_charger_algorithm_class.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_charger_framework",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_charger_framework.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_chg_type_det",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_cm_ipi",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_cm_ipi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_cm_mgr",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_cm_mgr.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_cm_mgr_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_cm_mgr_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_cmdq_drv_ext",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_cmdq_drv_ext.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_composite",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_core_ctl",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_cpu_power_throttling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_cpu_power_throttling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_cqdma",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_dcm",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dcm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_disp_notify",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_disp_notify.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_disp_sec",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_disp_sec.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dramc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dramc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dvfsrc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dvfsrc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dvfsrc_devfreq",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dvfsrc_devfreq.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dvfsrc_helper",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dvfsrc_helper.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dvfsrc_regulator",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dvfsrc_regulator.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dvfsrc_start",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dvfsrc_start.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_dynamic_loading_throttling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_dynamic_loading_throttling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_emi",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_emi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_fpsgo",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_gpu_hal",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_gpu_hal.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_gpu_qos",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_gpu_qos.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_gpufreq_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_gpufreq_mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_gpufreq_wrapper",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_gpufreq_wrapper.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_heap_debug",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_icc_core",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_icc_core.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_iommu",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_iommu.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_irtx_pwm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_jpeg",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_jpeg.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_kpd",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_kpd.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_low_battery_throttling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_low_battery_throttling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_lpm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_lpm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_lpm_dbg_common_v1",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk-lpm-dbg-common-v1.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_lpm_dbg_mt6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk-lpm-dbg-mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_lpm_plat_v1",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_lpm_plat_v1.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_mbox",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_mbox.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_mbox_mailbox",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_mbox_mailbox.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_md_power_throttling",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_md_power_throttling.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_mdpm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_mdpm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_mm_heap",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_mmc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_mmc_autok",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_mmc_dbg",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_mmdvfs",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_mmdvfs.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_mmdvfs_debug",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_mmdvfs_debug.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_mml",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_panel_ext",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_panel_ext.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_pbm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_pbm.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_pd_adapter",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_pd_adapter.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_pd_charging",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_pd_charging.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_pep",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_pep20",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_pep40",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_pep50",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_perf_common",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_perf_ioctl",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_pm_domain_disable_unused",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_pmic_keys",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_pmic_keys.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_pmic_wrap",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk-pmic-wrap.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_printk_ctrl",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_pwm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_qos",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_qos.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_rpmsg_mbox",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_rpmsg_mbox.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_scp_audio",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_scp_audiocommon",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_scp_ultra",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_scp_vow",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_scp_vow.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_scpsys",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_scpsys_bringup",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_scpsys_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_sec_heap",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_sec_heap.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_slbc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_smi",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_smi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_smi_dbg",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_socinfo",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_socinfo.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_sp_spk_amp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_sp_spk_amp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_spmi_pmic",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_ssc",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_ssc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_ssc_dbg_v2",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_swpm",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_swpm_dbg_common_v1",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_swpm_dbg_v6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_swpm_perf_arm_pmu",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_sync",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_sync.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_tinysys_ipi",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_tinysys_ipi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_u_ether",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_uart_apdma",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "mtk-uart-apdma.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_usb_f_rndis",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "mtk_vcodec_common",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_vcodec_common.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_vcodec_dec_v1",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_vcodec_dec_v1.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_vcodec_enc_v1",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_vcodec_enc_v1.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_vcu",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk-vcu.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_vow",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "mtk_vow.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "mtk_wdt",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "mtk_wdt.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "musb_boost",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "musb_hdrc",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "musb_hdrc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "musb_main",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "musb_main.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "nt36672c",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "nvmem_mt635x_efuse",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "nvmem_mt635x_efuse.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "nvmem_mtk_devinfo",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "nvmem_mtk_devinfo.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "panel_ai_tcl_nt36672c_vdo_120hz",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "panel_alpha_jdi_nt36672e_cphy_vdo",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "panel_alpha_jdi_nt36672e_vdo_120hz_hfp",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "panel_samsung_ana6705_cmd_fhdp",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "panel_tianma_r66451_cmd_120hz",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "panel_truly_td4330_cmd",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pd_chk_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pd_dbg_info",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "phy_generic",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "phy-generic.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "phy_mtk_tphy",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "phy_mtk_tphy.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "phy_mtk_ufs",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pidmap",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pinctrl_mt6789",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "pinctrl-mt6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "pinctrl_mtk_common_v2_debug",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pinctrl_mtk_v2",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pmic_lbat_service",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "pmic_lbat_service.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "pmic_temp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "pmic_temp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "pmsr",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "pn553",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "pn553.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "pwm_mtk_disp",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "reboot_mode",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "reboot-mode.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "regmap_spmi",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "regulator_vibrator",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "reset_ti_syscon",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "reset-ti-syscon.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "richtek_spm_cls",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "rpmb",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "rpmb_mtk",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "rpmb_mtk.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "rps_perf",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "rt4831a_drv",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "rt5133_regulator",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "rt_pd_manager",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "rtc_mt6397",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "rtc_mt6397.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "scheduler",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "scp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "scp.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "sec",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "sec_rng",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "sec_rng.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "sensorhub",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "sensorhub.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "snd_aw87xxx",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "snd_soc_audiodsp_common",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "snd_soc_mt6366",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "snd_soc_mt6366.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "snd_soc_mt6789_afe",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "snd_soc_mt6789_afe.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "snd_soc_mtk_common",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "snd_soc_mtk_common.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "snd_soc_mtk_scp_ultra",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "snd_soc_rt5512",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "snd_soc_tfa98xx",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "soc_temp_lvts",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "spi_mt65xx",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "spmi_mtk_pmif",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "spmtwam",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "sspm_v3",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "sspm_v3.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "sub2af",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "subaf",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "syscon_reboot_mode",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "syscon-reboot-mode.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "system_heap",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "system_heap.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "task_turbo",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "tcpc_class",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "tcpc_mt6370",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "tcpci_late_sync",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "teeperf",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "thermal_generic_adc",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "ACK in-tree source",
+        "thermal-generic-adc.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "thermal_interface",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "thermal_trace",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "tinysys_scmi",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "tinysys_scmi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "trace_mmstat",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "trusted_mem",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "trusted_mem.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "ufs_mediatek_dbg",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "ufs_mediatek_mod",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "uload_ind",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "v4l2_flash_led_class",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "vcp",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "vcp_status",
+    "early_load": true,
+    "vendor_dlkm": false,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "vdec_fmt",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "vdec_fmt.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "widevine_driver",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "widevine_driver.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "wlan_drv_gen4m_6789",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "wlan_drv_gen4m_6789.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "wmt_chrdev_wifi",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "wmt_chrdev_wifi.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "wmt_drv",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "DDK source",
+        "wmt_drv.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "yhm1003",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [],
+    "status": "needs mapping or source"
+  },
+  {
+    "module": "zram",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "GKI module",
+        "zram.ko"
+      ]
+    ],
+    "status": "name match only"
+  },
+  {
+    "module": "zsmalloc",
+    "early_load": false,
+    "vendor_dlkm": true,
+    "loaded_now": true,
+    "candidate_sources": [
+      [
+        "GKI module",
+        "zsmalloc.ko"
+      ]
+    ],
+    "status": "name match only"
+  }
+]

@@ -1,0 +1,435 @@
+
+/mnt/d/Android18-GSI/inspect/apex/bin/netbpfload:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000008000 <.text>:
+    8c80:      	add	x2, sp, #0x90
+    8c84:      	mov	x0, x21
+    8c88:      	stur	x8, [x29, #-0xa0]
+    8c8c:      	stur	w9, [x29, #-0xb8]
+    8c90:      	str	x19, [sp, #0xb0]
+    8c94:      	bl	0xf8b0 <_ZN7android4base11InitLoggingEPPcONSt3__18functionIFvNS0_5LogIdENS0_11LogSeverityEPKcS8_jS8_EEEONS4_IFvS8_EEE@plt>
+    8c98:      	ldr	x0, [sp, #0xb0]
+    8c9c:      	cmp	x0, x19
+    8ca0:      	b.eq	0x8cb0 <.text+0xcb0>
+    8ca4:      	cbz	x0, 0x8cc0 <.text+0xcc0>
+    8ca8:      	mov	w8, #0x28               // =40
+    8cac:      	b	0x8cb4 <.text+0xcb4>
+    8cb0:      	mov	w8, #0x20               // =32
+    8cb4:      	ldr	x9, [x0]
+    8cb8:      	ldr	x8, [x9, x8]
+    8cbc:      	blr	x8
+    8cc0:      	ldur	x0, [x29, #-0xa0]
+    8cc4:      	sub	x8, x29, #0xc0
+    8cc8:      	cmp	x0, x8
+    8ccc:      	b.eq	0x8cdc <.text+0xcdc>
+    8cd0:      	cbz	x0, 0x8cec <.text+0xcec>
+    8cd4:      	mov	w8, #0x28               // =40
+    8cd8:      	b	0x8ce0 <.text+0xce0>
+    8cdc:      	mov	w8, #0x20               // =32
+    8ce0:      	ldr	x9, [x0]
+    8ce4:      	ldr	x8, [x9, x8]
+    8ce8:      	blr	x8
+    8cec:      	nop
+    8cf0:      	adr	x9, 0x2e26
+    8cf4:      	mov	w8, #0x20               // =32
+    8cf8:      	ldr	q0, [x9]
+    8cfc:      	sub	x0, x29, #0xc0
+    8d00:      	mov	w1, wzr
+    8d04:      	mov	w2, #-0x80000000        // =-2147483648
+    8d08:      	mov	w3, #0x7fffffff         // =2147483647
+    8d0c:      	sturb	w8, [x29, #-0xc0]
+    8d10:      	str	q0, [sp, #0x70]
+    8d14:      	stur	q0, [x29, #-0xbf]
+    8d18:      	sturb	wzr, [x29, #-0xaf]
+    8d1c:      	bl	0xf8e0 <_ZN7android4base14GetIntPropertyIiEET_RKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEES2_S2_S2_@plt>
+    8d20:      	cbz	w0, 0x8d6c <.text+0xd6c>
+    8d24:      	bl	0xf8f8 <getuid@plt>
+    8d28:      	ldurb	w9, [x29, #-0xc0]
+    8d2c:      	ldur	x8, [x29, #-0xc0]
+    8d30:      	mov	w22, w0
+    8d34:      	tbz	w9, #0x0, 0x8d40 <.text+0xd40>
+    8d38:      	cmp	x8, #0x1
+    8d3c:      	b.ls	0x9bb0 <.text+0x1bb0>
+    8d40:      	tbz	w8, #0x0, 0x8d50 <.text+0xd50>
+    8d44:      	ldur	x0, [x29, #-0xb0]
+    8d48:      	and	x1, x8, #0xfffffffffffffffe
+    8d4c:      	bl	0xfaa8 <_ZdlPvm@plt>
+    8d50:      	cbnz	w22, 0x8d90 <.text+0xd90>
+    8d54:      	adrp	x1, 0x2000
+    8d58:      	add	x1, x1, #0xc90
+    8d5c:      	adrp	x2, 0x2000
+    8d60:      	add	x2, x2, #0x9a6
+    8d64:      	mov	w0, #0x6                // =6
+    8d68:      	b	0x914c <.text+0x114c>
+    8d6c:      	ldurb	w9, [x29, #-0xc0]
+    8d70:      	ldur	x8, [x29, #-0xc0]
+    8d74:      	tbz	w9, #0x0, 0x8d80 <.text+0xd80>
+    8d78:      	cmp	x8, #0x1
+    8d7c:      	b.ls	0x9cf8 <.text+0x1cf8>
+    8d80:      	tbz	w8, #0x0, 0x8d90 <.text+0xd90>
+    8d84:      	ldur	x0, [x29, #-0xb0]
+    8d88:      	and	x1, x8, #0xfffffffffffffffe
+    8d8c:      	bl	0xfaa8 <_ZdlPvm@plt>
+    8d90:      	cmp	w20, #0x2
+    8d94:      	b.ne	0x8dac <.text+0xdac>
+    8d98:      	ldr	x0, [x21, #0x8]
+    8d9c:      	adrp	x1, 0x3000
+    8da0:      	add	x1, x1, #0x7
+    8da4:      	bl	0xf940 <strcmp@plt>
+    8da8:      	cbz	w0, 0x90bc <.text+0x10bc>
+    8dac:      	nop
+    8db0:      	adr	x0, 0x9ea8 <.text+0x1ea8>
+    8db4:      	bl	0xfac0 <libbpf_set_print@plt>
+    8db8:      	bl	0xf8f8 <getuid@plt>
+    8dbc:      	str	w0, [sp, #0x60]
+    8dc0:      	mov	w0, #0x20               // =32
+    8dc4:      	bl	0xfa78 <_Znwm@plt>
+    8dc8:      	adrp	x19, 0x18000
+    8dcc:      	mov	w9, #0x851f             // =34079
+    8dd0:      	stur	x0, [x29, #-0xb0]
+    8dd4:      	ldrsw	x8, [x19, #0xfc]
+    8dd8:      	movk	w9, #0x51eb, lsl #16
+    8ddc:      	strb	wzr, [x0, #0x18]
+    8de0:      	mov	w2, #-0x80000000        // =-2147483648
+    8de4:      	mov	w3, #0x7fffffff         // =2147483647
+    8de8:      	smull	x8, w8, w9
+    8dec:      	adrp	x9, 0x1000
+    8df0:      	ldr	q0, [x9, #0xfc0]
+    8df4:      	adrp	x9, 0x2000
+    8df8:      	add	x9, x9, #0xb58
+    8dfc:      	ldr	x10, [x9, #0x10]
+    8e00:      	lsr	x11, x8, #32
+    8e04:      	stur	q0, [x29, #-0xc0]
+    8e08:      	ldr	q0, [x9]
+    8e0c:      	str	x10, [x0, #0x10]
+    8e10:      	asr	w9, w11, #5
+    8e14:      	str	q0, [x0]
+    8e18:      	sub	x0, x29, #0xc0
+    8e1c:      	add	x1, x9, x8, lsr #63
+    8e20:      	bl	0xf8e0 <_ZN7android4base14GetIntPropertyIiEET_RKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEES2_S2_S2_@plt>
+    8e24:      	ldurb	w9, [x29, #-0xc0]
+    8e28:      	ldur	x8, [x29, #-0xc0]
+    8e2c:      	tbz	w9, #0x0, 0x8e38 <.text+0xe38>
+    8e30:      	cmp	x8, #0x1
+    8e34:      	b.ls	0x9bbc <.text+0x1bbc>
+    8e38:      	tbz	w8, #0x0, 0x8e48 <.text+0xe48>
+    8e3c:      	ldur	x0, [x29, #-0xb0]
+    8e40:      	and	x1, x8, #0xfffffffffffffffe
+    8e44:      	bl	0xfaa8 <_ZdlPvm@plt>
+    8e48:      	adrp	x0, 0x2000
+    8e4c:      	add	x0, x0, #0x8fa
+    8e50:      	mov	w1, wzr
+    8e54:      	bl	0xfbf8 <access@plt>
+    8e58:      	mov	w22, w0
+    8e5c:      	cbz	w0, 0x8e70 <.text+0xe70>
+    8e60:      	bl	0xfb08 <__errno@plt>
+    8e64:      	ldr	w23, [x0]
+    8e68:      	cmp	w23, #0x2
+    8e6c:      	b.ne	0x9c88 <.text+0x1c88>
+    8e70:      	adrp	x0, 0x3000
+    8e74:      	add	x0, x0, #0xc
+    8e78:      	mov	w1, wzr
+    8e7c:      	bl	0xfbf8 <access@plt>
+    8e80:      	mov	w23, w0
+    8e84:      	cbz	w0, 0x8e98 <.text+0xe98>
+    8e88:      	bl	0xfb08 <__errno@plt>
+    8e8c:      	ldr	w24, [x0]
+    8e90:      	cmp	w24, #0x2
+    8e94:      	b.ne	0x9cc0 <.text+0x1cc0>
+    8e98:      	bl	0xf9d0 <android_get_device_api_level@plt>
+    8e9c:      	movi	v0.2d, #0000000000000000
+    8ea0:      	mov	w24, w0
+    8ea4:      	cmp	w0, #0x23
+    8ea8:      	str	x25, [sp, #0x70]
+    8eac:      	str	x26, [sp, #0x58]
+    8eb0:      	stur	q0, [x29, #-0x74]
+    8eb4:      	stp	q0, q0, [x29, #-0xb0]
+    8eb8:      	stp	q0, q0, [x29, #-0x90]
+    8ebc:      	stur	q0, [x29, #-0xc0]
+    8ec0:      	b.le	0x8f04 <.text+0xf04>
+    8ec4:      	adrp	x0, 0x2000
+    8ec8:      	add	x0, x0, #0xb3e
+    8ecc:      	sub	x1, x29, #0xc0
+    8ed0:      	bl	0xf970 <__system_property_get@plt>
+    8ed4:      	movi	v0.2d, #0000000000000000
+    8ed8:      	cmp	w24, #0x24
+    8edc:      	stur	q0, [sp, #0xdc]
+    8ee0:      	stp	q0, q0, [sp, #0xa0]
+    8ee4:      	stp	q0, q0, [sp, #0xc0]
+    8ee8:      	str	q0, [sp, #0x90]
+    8eec:      	b.eq	0x8f14 <.text+0xf14>
+    8ef0:      	adrp	x0, 0x2000
+    8ef4:      	add	x0, x0, #0x8e0
+    8ef8:      	add	x1, sp, #0x90
+    8efc:      	bl	0xf970 <__system_property_get@plt>
+    8f00:      	b	0x8f14 <.text+0xf14>
+    8f04:      	stur	q0, [sp, #0xdc]
+    8f08:      	stp	q0, q0, [sp, #0xa0]
+    8f0c:      	stp	q0, q0, [sp, #0xc0]
+    8f10:      	str	q0, [sp, #0x90]
+    8f14:      	ldr	x9, [x21]
+    8f18:      	adrp	x8, 0x18000
+    8f1c:      	cmp	w23, #0x0
+    8f20:      	ldr	w8, [x8, #0x108]
+    8f24:      	cset	w28, eq
+    8f28:      	cmp	w22, #0x0
+    8f2c:      	str	x9, [sp, #0x68]
+    8f30:      	adrp	x9, 0x18000
+    8f34:      	ldr	w21, [x19, #0xfc]
+    8f38:      	ldr	w9, [x9, #0xf0]
+    8f3c:      	lsr	w20, w8, #10
+    8f40:      	cset	w25, eq
+    8f44:      	str	w9, [sp, #0x64]
+    8f48:      	bl	0xfad8 <libbpf_major_version@plt>
+    8f4c:      	mov	w26, w0
+    8f50:      	bl	0xfaf0 <libbpf_minor_version@plt>
+    8f54:      	mov	w27, w0
+    8f58:      	bl	0xf8f8 <getuid@plt>
+    8f5c:      	adrp	x8, 0x18000
+    8f60:      	adrp	x9, 0x18000
+    8f64:      	adrp	x10, 0x18000
+    8f68:      	ldrb	w8, [x8, #0x10c]
+    8f6c:      	ldrb	w9, [x9, #0xec]
+    8f70:      	ldrb	w10, [x10, #0xe8]
+    8f74:      	ldr	x3, [sp, #0x68]
+    8f78:      	str	w0, [sp, #0x28]
+    8f7c:      	adrp	x1, 0x2000
+    8f80:      	add	x1, x1, #0xc90
+    8f84:      	str	w8, [sp, #0x40]
+    8f88:      	adrp	x8, 0x2000
+    8f8c:      	add	x8, x8, #0x3a4
+    8f90:      	adrp	x2, 0x2000
+    8f94:      	add	x2, x2, #0xe37
+    8f98:      	str	x8, [sp, #0x8]
+    8f9c:      	ldr	w8, [sp, #0x64]
+    8fa0:      	sub	x5, x29, #0xc0
+    8fa4:      	add	x6, sp, #0x90
+    8fa8:      	mov	w0, #0x4                // =4
+    8fac:      	mov	w4, w24
+    8fb0:      	mov	w7, w21
+    8fb4:      	str	w10, [sp, #0x50]
+    8fb8:      	str	w9, [sp, #0x48]
+    8fbc:      	str	w28, [sp, #0x38]
+    8fc0:      	str	w25, [sp, #0x30]
+    8fc4:      	str	w27, [sp, #0x20]
+    8fc8:      	str	w26, [sp, #0x18]
+    8fcc:      	str	w20, [sp, #0x10]
+    8fd0:      	str	w8, [sp]
+    8fd4:      	bl	0xf928 <__android_log_print@plt>
+    8fd8:      	cbz	w22, 0x9004 <.text+0x1004>
+    8fdc:      	cbz	w23, 0x9004 <.text+0x1004>
+    8fe0:      	adrp	x1, 0x2000
+    8fe4:      	add	x1, x1, #0xc90
+    8fe8:      	adrp	x2, 0x3000
+    8fec:      	add	x2, x2, #0x24f
+    8ff0:      	mov	w0, #0x6                // =6
+    8ff4:      	bl	0xf928 <__android_log_print@plt>
+    8ff8:      	mov	w0, #0x1                // =1
+    8ffc:      	ldr	x25, [sp, #0x70]
+    9000:      	b	0x91e0 <.text+0x11e0>
+    9004:      	ldr	x25, [sp, #0x70]
+    9008:      	orr	w8, w23, w22
+    900c:      	cbz	w8, 0x918c <.text+0x118c>
+    9010:      	adrp	x0, 0x2000
+    9014:      	add	x0, x0, #0xb34
+    9018:      	adrp	x1, 0x2000
+    901c:      	add	x1, x1, #0x3d6
+    9020:      	bl	0xa1dc <.text+0x21dc>
+    9024:      	adrp	x0, 0x2000
+    9028:      	add	x0, x0, #0x918
+    902c:      	mov	w1, wzr
+    9030:      	bl	0xfbf8 <access@plt>
+    9034:      	cbz	w0, 0x9158 <.text+0x1158>
+    9038:      	mov	w22, w0
+    903c:      	bl	0xfb08 <__errno@plt>
+    9040:      	ldr	w23, [x0]
+    9044:      	cmp	w23, #0x2
+    9048:      	b.ne	0x9d20 <.text+0x1d20>
+    904c:      	mov	x21, x0
+    9050:      	adrp	x0, 0x2000
+    9054:      	add	x0, x0, #0x681
+    9058:      	mov	w1, wzr
+    905c:      	bl	0xfbf8 <access@plt>
+    9060:      	cbz	w0, 0x9158 <.text+0x1158>
+    9064:      	ldr	w22, [x21]
+    9068:      	cmp	w22, #0x2
+    906c:      	b.ne	0x9e14 <.text+0x1e14>
+    9070:      	adrp	x8, 0x18000
+    9074:      	ldr	w22, [x8, #0xf0]
+    9078:      	lsr	w8, w22, #16
+    907c:      	cmp	w8, #0x408
+    9080:      	b.ls	0x91c4 <.text+0x11c4>
+    9084:      	lsr	w10, w22, #17
+    9088:      	adrp	x24, 0x18000
+    908c:      	cmp	w10, #0x206
+    9090:      	b.hi	0x9214 <.text+0x1214>
+    9094:      	ldrb	w9, [x24, #0x110]
+    9098:      	tbz	w9, #0x0, 0x9214 <.text+0x1214>
+    909c:      	adrp	x1, 0x2000
+    90a0:      	add	x1, x1, #0xc90
+    90a4:      	adrp	x2, 0x3000
+    90a8:      	add	x2, x2, #0x14f
+    90ac:      	mov	w0, #0x6                // =6
+    90b0:      	bl	0xf928 <__android_log_print@plt>
+    90b4:      	mov	w0, #0x4                // =4
+    90b8:      	b	0x91e0 <.text+0x11e0>
+    90bc:      	mov	w8, #0x20               // =32
+    90c0:      	ldr	q0, [sp, #0x70]
+    90c4:      	sub	x0, x29, #0xc0
+    90c8:      	sturb	w8, [x29, #-0xc0]
+    90cc:      	mov	w8, #0x3102             // =12546
+    90d0:      	add	x1, sp, #0x90
+    90d4:      	stur	q0, [x29, #-0xbf]
+    90d8:      	sturb	wzr, [x29, #-0xaf]
+    90dc:      	strh	w8, [sp, #0x90]
+    90e0:      	strb	wzr, [sp, #0x92]
+    90e4:      	bl	0xf958 <_ZN7android4base11SetPropertyERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_@plt>
+    90e8:      	ldrb	w9, [sp, #0x90]
+    90ec:      	ldr	x8, [sp, #0x90]
+    90f0:      	mov	w19, w0
+    90f4:      	tbz	w9, #0x0, 0x9100 <.text+0x1100>
+    90f8:      	cmp	x8, #0x1
+    90fc:      	b.ls	0x9d18 <.text+0x1d18>
+    9100:      	tbz	w8, #0x0, 0x9110 <.text+0x1110>
+    9104:      	ldr	x0, [sp, #0xa0]
+    9108:      	and	x1, x8, #0xfffffffffffffffe
+    910c:      	bl	0xfaa8 <_ZdlPvm@plt>
+    9110:      	ldurb	w9, [x29, #-0xc0]
+    9114:      	ldur	x8, [x29, #-0xc0]
+    9118:      	tbz	w9, #0x0, 0x9124 <.text+0x1124>
+    911c:      	cmp	x8, #0x1
+    9120:      	b.ls	0x9d1c <.text+0x1d1c>
+    9124:      	tbz	w8, #0x0, 0x9134 <.text+0x1134>
+    9128:      	ldur	x0, [x29, #-0xb0]
+    912c:      	and	x1, x8, #0xfffffffffffffffe
+    9130:      	bl	0xfaa8 <_ZdlPvm@plt>
+    9134:      	adrp	x1, 0x2000
+    9138:      	add	x1, x1, #0xc90
+    913c:      	tbz	w19, #0x0, 0x91ac <.text+0x11ac>
+    9140:      	adrp	x2, 0x2000
+    9144:      	add	x2, x2, #0x5d1
+    9148:      	mov	w0, #0x4                // =4
+    914c:      	bl	0xf928 <__android_log_print@plt>
+    9150:      	mov	w0, wzr
+    9154:      	b	0x91e0 <.text+0x11e0>
+    9158:      	adrp	x0, 0x2000
+    915c:      	add	x0, x0, #0xfbc
+    9160:      	adrp	x1, 0x2000
+    9164:      	add	x1, x1, #0x6a0
+    9168:      	bl	0xa1dc <.text+0x21dc>
+    916c:      	adrp	x1, 0x2000
+    9170:      	add	x1, x1, #0xc90
+    9174:      	adrp	x2, 0x2000
+    9178:      	add	x2, x2, #0x646
+    917c:      	mov	w0, #0x6                // =6
+    9180:      	bl	0xf928 <__android_log_print@plt>
+    9184:      	mov	w0, #0x2                // =2
+    9188:      	b	0x91e0 <.text+0x11e0>
+    918c:      	adrp	x1, 0x2000
+    9190:      	add	x1, x1, #0xc90
+    9194:      	adrp	x2, 0x2000
+    9198:      	add	x2, x2, #0x839
+    919c:      	mov	w0, #0x6                // =6
+    91a0:      	bl	0xf928 <__android_log_print@plt>
+    91a4:      	mov	w0, #0x1                // =1
+    91a8:      	b	0x91e0 <.text+0x11e0>
+    91ac:      	adrp	x2, 0x2000
+    91b0:      	add	x2, x2, #0x499
+    91b4:      	mov	w0, #0x6                // =6
+    91b8:      	bl	0xf928 <__android_log_print@plt>
+    91bc:      	mov	w0, #0x7d               // =125
+    91c0:      	b	0x91e0 <.text+0x11e0>
+    91c4:      	adrp	x1, 0x2000
+    91c8:      	add	x1, x1, #0xc90
+    91cc:      	adrp	x2, 0x2000
+    91d0:      	add	x2, x2, #0x276
+    91d4:      	mov	w0, #0x6                // =6
+    91d8:      	bl	0xf928 <__android_log_print@plt>
+    91dc:      	mov	w0, #0x3                // =3
+    91e0:      	ldr	x8, [x25, #0x28]
+    91e4:      	ldur	x9, [x29, #-0x10]
+    91e8:      	cmp	x8, x9
+    91ec:      	b.ne	0x9b24 <.text+0x1b24>
+    91f0:      	add	sp, sp, #0x1b0
+    91f4:      	ldp	x20, x19, [sp, #0x50]
+    91f8:      	ldp	x22, x21, [sp, #0x40]
+    91fc:      	ldp	x24, x23, [sp, #0x30]
+    9200:      	ldp	x26, x25, [sp, #0x20]
+    9204:      	ldp	x28, x27, [sp, #0x10]
+    9208:      	ldp	x29, x30, [sp], #0x60
+    920c:      	autiasp
+    9210:      	ret
+    9214:      	adrp	x9, 0x18000
+    9218:      	cmp	w8, #0x412
+    921c:      	ldrb	w9, [x9, #0x114]
+    9220:      	b.hi	0x9248 <.text+0x1248>
+    9224:      	cbz	w9, 0x9248 <.text+0x1248>
+    9228:      	adrp	x1, 0x2000
+    922c:      	add	x1, x1, #0xc90
+    9230:      	adrp	x2, 0x2000
+    9234:      	add	x2, x2, #0xfc8
+    9238:      	mov	w0, #0x6                // =6
+    923c:      	bl	0xf928 <__android_log_print@plt>
+    9240:      	mov	w0, #0x5                // =5
+    9244:      	b	0x91e0 <.text+0x11e0>
+    9248:      	lsr	w11, w22, #18
+    924c:      	adrp	x20, 0x18000
+    9250:      	cmp	w11, #0x140
+    9254:      	b.hi	0x9280 <.text+0x1280>
+    9258:      	ldrb	w11, [x20, #0x118]
+    925c:      	tbz	w11, #0x0, 0x9280 <.text+0x1280>
+    9260:      	adrp	x1, 0x2000
+    9264:      	add	x1, x1, #0xc90
+    9268:      	adrp	x2, 0x2000
+    926c:      	add	x2, x2, #0x9d3
+    9270:      	mov	w0, #0x6                // =6
+    9274:      	bl	0xf928 <__android_log_print@plt>
+    9278:      	mov	w0, #0x6                // =6
+    927c:      	b	0x91e0 <.text+0x11e0>
+    9280:      	cmp	w10, #0x284
+    9284:      	b.hi	0x92a8 <.text+0x12a8>
+    9288:      	adrp	x10, 0x18000
+    928c:      	ldrb	w10, [x10, #0x11c]
+    9290:      	tbz	w10, #0x0, 0x92a8 <.text+0x12a8>
+    9294:      	adrp	x1, 0x2000
+    9298:      	add	x1, x1, #0xc90
+    929c:      	adrp	x2, 0x3000
+    92a0:      	add	x2, x2, #0x3f5
+    92a4:      	b	0x92f4 <.text+0x12f4>
+    92a8:      	cmp	w8, #0x50e
+    92ac:      	b.hi	0x92d0 <.text+0x12d0>
+    92b0:      	adrp	x10, 0x18000
+    92b4:      	ldrb	w10, [x10, #0x120]
+    92b8:      	tbz	w10, #0x0, 0x92d0 <.text+0x12d0>
+    92bc:      	adrp	x1, 0x2000
+    92c0:      	add	x1, x1, #0xc90
+    92c4:      	adrp	x2, 0x3000
+    92c8:      	add	x2, x2, #0x1e6
+    92cc:      	b	0x92f4 <.text+0x12f4>
+    92d0:      	cmp	w8, #0x600
+    92d4:      	b.hi	0x9304 <.text+0x1304>
+    92d8:      	adrp	x8, 0x18000
+    92dc:      	ldrb	w8, [x8, #0x124]
+    92e0:      	tbz	w8, #0x0, 0x9304 <.text+0x1304>
+    92e4:      	adrp	x1, 0x2000
+    92e8:      	add	x1, x1, #0xc90
+    92ec:      	adrp	x2, 0x2000
+    92f0:      	add	x2, x2, #0xe87
+    92f4:      	mov	w0, #0x6                // =6
+    92f8:      	bl	0xf928 <__android_log_print@plt>
+    92fc:      	mov	w0, #0x7                // =7
+    9300:      	b	0x91e0 <.text+0x11e0>
+    9304:      	cbz	w9, 0x9534 <.text+0x1534>
+    9308:      	bl	0xa448 <.text+0x2448>
+    930c:      	mov	w23, w0
+    9310:      	tbnz	w0, #0x0, 0x9334 <.text+0x1334>
+    9314:      	adrp	x1, 0x2000
+    9318:      	add	x1, x1, #0xc90
+    931c:      	adrp	x2, 0x2000
+    9320:      	add	x2, x2, #0x9f8
+    9324:      	mov	w0, #0x5                // =5
+    9328:      	bl	0xf928 <__android_log_print@plt>
+    932c:      	adrp	x8, 0x18000
+    9330:      	ldr	w22, [x8, #0xf0]

@@ -1,0 +1,89 @@
+init: Command 'mount none /system/bin/netbpfload-air1 /apex/com.android.tethering/bin/netbpfload bind' action=load-bpf-programs (/system/etc/init/netbpfload.rc:21) took 2ms and failed: mount() failed: Permission deniedprobe]
+type=1400 audit(1796622668.648:337): avc:  denied  { mounton } for  comm="init" path="/apex/com.android.tethering/bin/netbpfload" dev="dm-51" ino=19 scontext=u:r:init:s0 tcontext=u:object_r:bpfloader_exec:s0 tclass=file permissive=0
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 re
+NetBpfLoad: Tethering APEX version 380299999
+NetBpfLoad: Android 26Q3 requires kernel 5.15.5 
+init: Command 'mount none /system/bin/netbpfload-air1 /apex/com.android.tethering/bin/netbpfload bind' action=load-bpf-programs (/system/etc/init/netbpfload.rc:21) took 4ms and failed: mount() failed: Permission deniedfffffc\
+type=1400 audit(1796623748.608:337): avc:  denied  { mounton } for  comm="init" path="/apex/com.android.tethering/bin/netbpfload" dev="dm-51" ino=19 scontext=u:r:init:s0 tcontext=u:object_r:bpfloader_exec:s0 tclass=file permissive=0^
+NetBpfLoad: /apex/com.android.tethering/bin/netbpfload api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100verd
+NetBpfLoad: Tethering APEX version 380299999ed -e
+NetBpfLoad: Android 26Q3 requires kernel 5.15.ysf
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: starting service 'air1_bpfloader'...
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 
+init: ... started service 'air1_bpfloader' has pid 10520/ 
+init: SVC_EXEC service 'air1_bpfloader' pid 1052 (uid 0 gid 0+7 context default) started; waiting...xtco0 
+NetBpfLoad: /system/bin/netbpfload-air1 api:37/37.2/DEV/3801 kver:50a010d (64-on-aarch64:4k) libbpf: v1.8 uid:0 rc:01 user:100 u2 
+NetBpfLoad: Tethering APEX version 380299999usb-3 
+NetBpfLoad: detected 5 of 5: 2027Q2 api:38.0.0=3800
+NetBpfLoad: file /apex/com.android.tethering/etc/bpf/mainline/offload.o is on device 65075, while we are on device 650316 
+init: Service 'air1_bpfloader' (pid 1052) received SIGABRT waiting took 0.041000 seconds; 
+init: Sending SIGKILL to service 'air1_bpfloader' (pid 1052) process group...=3f< 
+init: Service air1_bpfloader has 'reboot_on_failure' option and failed, shutting down system.u:o> 

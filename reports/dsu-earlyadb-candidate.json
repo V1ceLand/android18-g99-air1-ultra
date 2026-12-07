@@ -1,0 +1,11 @@
+{
+  "image": "system-air1-earlyadb-debug.img",
+  "bytes": 2105049088,
+  "sha256": "0cad7e3453a2eb22225132bb316e46fba088119199729f698817f1de6eaa36bd",
+  "change": "Bounded early USB setup from live init.usb.configfs.rc before BPF.",
+  "usb_controller": "musb-hdrc",
+  "usb_vid_pid": "0e8d:201c",
+  "status": "DIAGNOSTIC - NOT BOOT TESTED",
+  "adb_public_key_provisioned": true,
+  "note": "Only this PC's public key was provisioned in the blank DSU image; private key and primary OS unchanged."
+}

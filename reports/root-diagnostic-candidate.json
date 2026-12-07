@@ -1,0 +1,14 @@
+{
+  "candidate": "boot-air1-5.10.269-magisk31.1.img",
+  "bytes": 21082112,
+  "sha256": "9512d60854e864c0a83823fa11a0e7e6b692a3292eac6d163d2741a33b463811",
+  "kernel_unchanged": true,
+  "kernel_sha256": "fa853ff0f268492c1f7945966b933773b997cf04bcd29ce3e2f1639335619a0a",
+  "magisk": "official v31.1",
+  "patched_on_same_phone": true,
+  "keepverity": true,
+  "keepforceencrypt": true,
+  "patch_vbmeta_flag": false,
+  "status": "PREPARED ONLY - NOT FLASHED",
+  "restore_image": "boot-air1-5.10.269-stock-ramdisk.img"
+}

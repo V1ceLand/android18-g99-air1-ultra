@@ -1,0 +1,9 @@
+{
+  "candidate": "boot-air1-5.10.269-stock-ramdisk.img",
+  "sha256": "05d85cfaa2244777748861b5bed0479119a8b3346c3284419caddda8c5676eed",
+  "bytes": 21082112,
+  "stock_ramdisk_preserved": true,
+  "kernel_matches_gki": true,
+  "backup": "../backup-device/boot_a-sp.img",
+  "note": "184 ramdisk modules checked; vendor_dlkm binaries unavailable to shell; static audit is not proof of boot."
+}

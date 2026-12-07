@@ -1,0 +1,56 @@
+{
+  "before_sha256": "4c2b4413ad1edc164ad6aa3fcd653478830d73e242c6742096251858f41777b5",
+  "after_sha256": "7d5e1b4c9d70b1d2855f6360475d3b501dcfaffd3a57207f9b3c83b19ac734ac",
+  "image_bytes": 2105049088,
+  "entries": [
+    {
+      "offset": 2004488192,
+      "bytes": 4096,
+      "old": "00-old.bin",
+      "new": "00-new.bin",
+      "old_sha256": "98f7d7b6265c172783b77131673cca73925c736c820160f7ac7cc83ffee2243c",
+      "new_sha256": "c3784fe639dbd8f266747e9541a5fe97b44c61d5e4183bc32d65897178407ad9"
+    },
+    {
+      "offset": 2004492288,
+      "bytes": 4096,
+      "old": "01-old.bin",
+      "new": "01-new.bin",
+      "old_sha256": "b81e6e301e208c5f1a5817b77b48645a7a785046a16886db6824c8d4c0ba0e3b",
+      "new_sha256": "ef58caa5493f60de8634bde8a1d6d7988ed15083ac4ab3ba6f66bb1736e67d14"
+    },
+    {
+      "offset": 2071744512,
+      "bytes": 4096,
+      "old": "02-old.bin",
+      "new": "02-new.bin",
+      "old_sha256": "4948a9d0eea63f1b65b677d4279cbccf23f2f8efd7d9a3cd7f991e8755953fa0",
+      "new_sha256": "2010606fb2aaafb709d02421f1cf70ac58569cec6fbce41c65debfd290e8ffc5"
+    },
+    {
+      "offset": 2071867392,
+      "bytes": 4096,
+      "old": "03-old.bin",
+      "new": "03-new.bin",
+      "old_sha256": "0997bf4dd0d992bc219e609ba9ef12e84f0ca64b855c92ec989004f3916045e3",
+      "new_sha256": "6dc1d8e55fe8789bd36579cd92ba0e0159b608f5c54029d39a3997c3dd168a6e"
+    },
+    {
+      "offset": 2087534592,
+      "bytes": 4096,
+      "old": "04-old.bin",
+      "new": "04-new.bin",
+      "old_sha256": "fbee653f2bd49d23302443e6d448eeefb31478c0fc6abbc7642a57dec27fc121",
+      "new_sha256": "c57d5a107c6a7fe3eb6daa130c2f5ea6c907e1f3650a9b3c7148090347565c3c"
+    },
+    {
+      "offset": 2088062976,
+      "bytes": 4096,
+      "old": "05-old.bin",
+      "new": "05-new.bin",
+      "old_sha256": "d7db495f4c1c548e9e31c844348a08904a924d94d36c918f4bcaf85380b3c580",
+      "new_sha256": "a40e08bd2fd581bc1f1d658a2944a1d96e3d183080e31864f25b7cd8bcba0bc8"
+    }
+  ],
+  "status": "PREPARED, NOT APPLIED"
+}

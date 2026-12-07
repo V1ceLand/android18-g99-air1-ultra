@@ -1,0 +1,12 @@
+{
+  "files": 185,
+  "bytes": 128316171,
+  "export_manifest_entries_verified": 157,
+  "json_parse": "PASS",
+  "python_ast_parse": "PASS",
+  "owned_documentation_local_links": "PASS; upstream snapshots retain original relative links",
+  "known_serial_ssid_adb_key_private_key_token_scan": "PASS",
+  "build_input_archive_path_review": "PASS",
+  "phone_access": "NONE during publication",
+  "public_image_runtime_test": "NOT PERFORMED"
+}

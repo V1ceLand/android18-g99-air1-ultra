@@ -1,0 +1,44 @@
+# 2027 2 38 0 0 # 27q2 sdk/api level 38.0 - Android 18 Daifuku QPR0
+on load-bpf-programs
+    write /proc/sys/kernel/kptr_restrict 1
+    write /config/usb_gadget/g1/UDC none
+    rm /config/usb_gadget/g1/configs/b.1/f1
+    rm /config/usb_gadget/g1/configs/b.1/f2
+    rm /config/usb_gadget/g1/configs/b.1/f3
+    write /config/usb_gadget/g1/bDeviceClass 0
+    write /config/usb_gadget/g1/bDeviceSubClass 0
+    write /config/usb_gadget/g1/bDeviceProtocol 0
+    write /config/usb_gadget/g1/idVendor 0x0e8d
+    write /config/usb_gadget/g1/idProduct 0x201c
+    setprop sys.usb.config adb
+    start adbd
+    wait /dev/usb-ffs/adb/ep1 5
+    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration adb
+    symlink /config/usb_gadget/g1/functions/ffs.adb /config/usb_gadget/g1/configs/b.1/f1
+    write /config/usb_gadget/g1/UDC musb-hdrc
+    setprop sys.usb.state adb
+    wait /dev/air1_debug_delay 20
+    start adbd
+    exec_start air1_bpfloader
+    wait_for_prop bpf.progs_loaded 1
+    write /proc/sys/kernel/kptr_restrict 2
+    exec_start netd1shot
+    start netd
+service bpfloader /system/bin/false
+    disabled # started on demand via trigger
+    user root
+    oneshot
+    reboot_on_failure reboot,netbpfload-missing
+    updatable
+service air1_bpfloader /system/bin/netbpfload-air1
+    disabled
+    capabilities CHOWN SYS_ADMIN NET_ADMIN SYSLOG
+    group root graphics network_stack net_admin net_bw_acct net_bw_stats net_raw system
+    user root
+    file /dev/kmsg w
+    setenv LD_LIBRARY_PATH /apex/com.android.tethering/lib64
+    rlimit memlock 1073741824 1073741824
+    oneshot
+    reboot_on_failure reboot,air1-bpfloader-failed
+    updatable
+#                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          

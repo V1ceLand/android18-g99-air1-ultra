@@ -1,0 +1,5 @@
+write /mnt/d/Android18-GSI/port-air1/libnetd_air1.so /system/lib64/libnetd_air1.so
+set_inode_field /system/lib64/libnetd_air1.so mode 0100644
+set_inode_field /system/lib64/libnetd_air1.so uid 0
+set_inode_field /system/lib64/libnetd_air1.so gid 0
+ea_set -f /mnt/d/Android18-GSI/port-air1/system-lib-selabel.bin /system/lib64/libnetd_air1.so security.selinux

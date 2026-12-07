@@ -1,0 +1,11 @@
+{
+  "image": "system-air1-netd510-soname-debug.img",
+  "bytes": 2105049088,
+  "sha256": "7d5e1b4c9d70b1d2855f6360475d3b501dcfaffd3a57207f9b3c83b19ac734ac",
+  "e2fsck": 0,
+  "avb_verification": "PASS",
+  "status": "NOT BOOT TESTED",
+  "change": "SONAME and ELF BASE version hash match DT_NEEDED",
+  "before_sha256": "4c2b4413ad1edc164ad6aa3fcd653478830d73e242c6742096251858f41777b5",
+  "original_gzip_backup": "system-air1-netd510-debug.img.gz"
+}
